@@ -1,0 +1,201 @@
+{
+  "stages": [
+    {
+      "stage": 1,
+      "key": "land_prep",
+      "name": "Stage 1: Land Preparation & Root-Rot Prevention",
+      "name_te": "దశ 1: భూమి తయారీ & వేరు కుళ్ళు నివారణ",
+      "day_range": "Days -14 to 0",
+      "tasks": [
+        {
+          "day_offset": -14,
+          "shift": "morning",
+          "category": "land_prep",
+          "priority_tag": "land_prep",
+          "title": "Deep Ploughing & Sun Solarization",
+          "title_te": "లోతు దుక్కి & ఎండకు ఆరబెట్టడం (సోలరైజేషన్)",
+          "description": "Plough 20–25 cm deep and expose clods to hot sun for 7 days to kill Pythium, Fusarium & root-knot nematodes.",
+          "description_te": "20–25 సెం.మీ లోతుగా దున్ని 7 రోజులు ఎండకు ఆరబెట్టడం ద్వారా భూమిలోని ఫంగస్ & నులిపురుగులను నాశనం చేయండి."
+        },
+        {
+          "day_offset": -7,
+          "shift": "morning",
+          "category": "land_prep",
+          "priority_tag": "land_prep",
+          "title": "Raised Bed Forming & Drainage Channel Check",
+          "title_te": "ఎత్తు మళ్ళు & నీటి పారుదల కాలువల తనిఖీ",
+          "description": "Form 15–20 cm raised beds with clear side drainage furrows to prevent waterlogging and root rot.",
+          "description_te": "నీరు నిలిచి వేరు కుళ్ళు రాకుండా 15–20 సెం.మీ ఎత్తు మళ్ళు మరియు పక్కన కాలువలు సిద్ధం చేయండి."
+        },
+        {
+          "day_offset": -3,
+          "shift": "morning",
+          "category": "land_prep",
+          "priority_tag": "land_prep",
+          "title": "Basal Organic Manure + Neem Cake + Trichoderma Application",
+          "title_te": "పశువుల ఎరువు + వేప పిండి + ట్రైకోడెర్మా వేయడం",
+          "description": "Mix well-decomposed buffalo/cow dung or vermicompost + neem cake + Trichoderma viride into topsoil and verify pH 6.0–6.8.",
+          "description_te": "బాగా చివికిన గేదె/ఆవు పేడ లేదా వర్మీకంపోస్ట్ + వేప పిండి + ట్రైకోడెర్మా మట్టిలో కలిపి pH 6.0–6.8 ఉందో చూడండి."
+        }
+      ]
+    },
+    {
+      "stage": 2,
+      "key": "sowing_nursery",
+      "name": "Stage 2: Seed Treatment & Sowing / Nursery",
+      "name_te": "దశ 2: విత్తన శుద్ధి & విత్తడం / నర్సరీ",
+      "day_range": "Days 0 to 25",
+      "tasks": [
+        {
+          "day_offset": 0,
+          "shift": "morning",
+          "category": "sowing",
+          "priority_tag": "land_prep",
+          "title": "Bio-Fungicide Seed Treatment (Trichoderma) & Sowing",
+          "title_te": "విత్తన శుద్ధి (ట్రైకోడెర్మా) & విత్తడం",
+          "description": "Coat seeds with Trichoderma viride (5 g/kg seed) or Pseudomonas to stop damping-off and collar rot before sowing.",
+          "description_te": "నారుకుళ్ళు రాకుండా విత్తనాలను ట్రైకోడెర్మా విరిడి (5 గ్రా/కిలో) తో శుద్ధి చేసి విత్తండి."
+        },
+        {
+          "day_offset": 7,
+          "shift": "morning",
+          "category": "irrigation",
+          "priority_tag": "routine",
+          "title": "Germination Check & Moisture Balance",
+          "title_te": "మొలక శాతం & తేమ తనిఖీ",
+          "description": "Count sprouted cavities or bed emergence; avoid excess evening moisture to keep collars dry.",
+          "description_te": "మొలకెత్తిన శాతాన్ని లెక్కించి సాయంత్రం అధిక తేమ లేకుండా చూడండి."
+        }
+      ]
+    },
+    {
+      "stage": 3,
+      "key": "transplanting",
+      "name": "Stage 3: Transplanting & Establishment",
+      "name_te": "దశ 3: నాటు వేయడం & మొక్క స్థిరపడటం",
+      "day_range": "Days 25 to 35",
+      "tasks": [
+        {
+          "day_offset_from_transplant": -4,
+          "shift": "evening",
+          "category": "cover",
+          "priority_tag": "routine",
+          "title": "Hardening-Off Pro-Tray Seedlings",
+          "title_te": "నర్సరీ నారును ఎండకు అలవాటు చేయడం",
+          "description": "Gradually expose seedlings to 4–5 hours sun and reduce misting 4 days before transplanting.",
+          "description_te": "నాటడానికి 4 రోజుల ముందు నారుకు 4–5 గంటల ఎండ తగిలేలా చేసి నీరు కొద్దిగా తగ్గించండి."
+        },
+        {
+          "day_offset_from_transplant": 0,
+          "shift": "evening",
+          "category": "treatment",
+          "priority_tag": "feeding",
+          "title": "Evening Transplanting + Starter Root Drench",
+          "title_te": "సాయంత్రం నాటు వేయడం + వేర్ల డ్రెంచింగ్",
+          "description": "Transplant in cool evening hours and drench root zone with diluted Vermicompost Tea (1:10) + Trichoderma.",
+          "description_te": "సాయంత్రం చల్లని సమయంలో నాటు వేసి వర్మీకంపోస్ట్ టీ (1:10) + ట్రైకోడెర్మా ద్రావణం పోయండి."
+        }
+      ]
+    },
+    {
+      "stage": 4,
+      "key": "vegetative",
+      "name": "Stage 4: Vegetative Growth & Resistance Building",
+      "name_te": "దశ 4: శాఖీయ పెరుగుదల & రోగనిరోధక శక్తి",
+      "day_range": "Vegetative Phase",
+      "tasks": [
+        {
+          "day_offset_from_veg": 0,
+          "shift": "morning",
+          "category": "cover",
+          "priority_tag": "routine",
+          "trellis_only": true,
+          "title": "Install Bamboo/Wire Trellis & Staking",
+          "title_te": "పందిరి / కర్రల సపోర్ట్ ఏర్పాటు చేయండి",
+          "description": "Erect stakes or overhead pandal trellis before vines trail on wet soil (reduces fruit rot & mildew).",
+          "description_te": "తీగలు నేలపై పాకితే కుళ్ళు తెగులు వస్తుంది కాబట్టి త్వరగా పందిరి లేదా కర్రల సపోర్ట్ కట్టండి."
+        },
+        {
+          "day_offset_from_veg": 3,
+          "shift": "evening",
+          "category": "fermentation",
+          "priority_tag": "feeding",
+          "lead_time_hours": 72,
+          "title": "Brew Cow Dung / Vermicompost Tea (72h Lead Prep)",
+          "title_te": "పేడ / వర్మీకంపోస్ట్ టీ తయారీ ప్రారంభించండి (72గం ముందు)",
+          "description": "Start aerating cow dung/vermicompost tea with jaggery + besan 72 hours ahead of vegetative drench.",
+          "description_te": "మొక్కల ఎదుగుదలకు 72 గంటల ముందే పేడ/వర్మీకంపోస్ట్ టీ నానబెట్టండి."
+        },
+        {
+          "day_offset_from_veg": 6,
+          "shift": "evening",
+          "category": "spray",
+          "priority_tag": "urgent_disease",
+          "title": "Preventive Neem Oil Spray & Sticky-Trap Placement",
+          "title_te": "నివారణ వేప నూనె పిచికారీ & జిగురు అట్టలు",
+          "description": "Spray Neem Oil 1500 ppm (2.5 ml/L) on leaf undersides and place yellow sticky traps 6–8 inches above canopy.",
+          "description_te": "ఆకుల అడుగు భాగంలో వేప నూనె (2.5 మి.లీ/లీటర్) పిచికారీ చేసి పసుపు జిగురు అట్టలు కట్టండి."
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "key": "flowering",
+      "name": "Stage 5: Flowering & Fruit Set (Yield Maximization)",
+      "name_te": "దశ 5: పూత & కాయ దశ (అధిక దిగుబడి)",
+      "day_range": "Flowering & Fruiting",
+      "tasks": [
+        {
+          "day_offset_from_flower": -2,
+          "shift": "evening",
+          "category": "fermentation",
+          "priority_tag": "feeding",
+          "lead_time_hours": 48,
+          "title": "Soak Banana Peels for Potassium Boost (48h Lead Prep)",
+          "title_te": "పొటాషియం కోసం అరటి తొక్కలు నానబెట్టండి (48గం ముందు)",
+          "description": "Prepare Banana Peel Potassium Extract 48 hours before flowering feed to boost flower set & pod/fruit weight.",
+          "description_te": "పూత నిలబడటానికి & కాయ బరువు పెరగడానికి 48 గంటల ముందు అరటి తొక్కల ద్రావణం సిద్ధం చేయండి."
+        },
+        {
+          "day_offset_from_flower": 0,
+          "shift": "morning",
+          "category": "feeding",
+          "priority_tag": "feeding",
+          "title": "Flowering Potassium & Eggshell Calcium Foliar Feed",
+          "title_te": "పూత దశ పొటాషియం & గుడ్డు పెంకుల కాల్షియం పిచికారీ",
+          "description": "Apply Banana Peel Extract (1:10) + Eggshell Calcium (2 ml/L) or NPK 00:52:34; keep drip moisture steady to prevent blossom-end rot.",
+          "description_te": "అరటి తొక్కల ద్రావణం (1:10) + కాల్షియం (2 మి.లీ/లీటర్) అందించి తేమ సమతుల్యంగా ఉంచండి."
+        }
+      ]
+    },
+    {
+      "stage": 6,
+      "key": "harvest",
+      "name": "Stage 6: Harvest & Post-Harvest",
+      "name_te": "దశ 6: కోత & పంట అనంతర నిర్వహణ",
+      "day_range": "Harvest & Cleanup",
+      "tasks": [
+        {
+          "day_offset_from_harvest": 0,
+          "shift": "morning",
+          "category": "harvest",
+          "priority_tag": "routine",
+          "title": "Harvest Picking Cycle & Angadi Bazaar Rate Log",
+          "title_te": "కోత లెక్కింపు & మార్కెట్ ధర నమోదు",
+          "description": "Pick mature produce early morning, weigh kg/Gunta, and log selling price (₹/kg) in Analytics.",
+          "description_te": "ఉదయాన్నే కోత కోసి గుంటకు దిగుబడి (కిలోలు) మరియు మార్కెట్ ధర నమోదు చేయండి."
+        },
+        {
+          "day_offset_from_harvest": 20,
+          "shift": "evening",
+          "category": "land_prep",
+          "priority_tag": "land_prep",
+          "title": "Post-Harvest Residue Cleanup & Composting",
+          "title_te": "పంట అవశేషాల శుభ్రత & కంపోస్ట్ తయారీ",
+          "description": "Remove diseased vines/stalks away from plot, compost healthy biomass, and prepare soil for next crop rotation.",
+          "description_te": "వ్యాధి సోకిన మొక్కలను తొలగించి ఆరోగ్యకరమైన అవశేషాలను కంపోస్ట్ చేయండి."
+        }
+      ]
+    }
+  ]
+}

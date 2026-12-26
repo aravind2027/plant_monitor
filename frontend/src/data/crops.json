@@ -1,0 +1,498 @@
+[
+  {
+    "slug": "green-chilli",
+    "name": "Green Chilli",
+    "name_te": "పచ్చి మిరప",
+    "category": "Solanaceae Fruit",
+    "category_te": "మిరప జాతి",
+    "planting_method": "Nursery Pro-Tray",
+    "planting_method_te": "ప్రో-ట్రే నర్సరీ",
+    "needs_trellis": false,
+    "days_to_germination": 7,
+    "days_to_transplant": 28,
+    "days_to_flowering": 52,
+    "days_to_first_harvest": 78,
+    "total_season_days": 165,
+    "spacing_cm": "60 x 45",
+    "plants_per_gunta": 370,
+    "trays_per_gunta_104": 3.8,
+    "basal_manure_kg_per_gunta": 250,
+    "neem_cake_kg_per_gunta": 5.0,
+    "trichoderma_g_per_gunta": 50,
+    "vulnerabilities": [
+      "Chilli Leaf Curl Virus (CLCV)",
+      "Nursery Damping-Off / Collar Rot (Pythium)",
+      "Thrips & Mite Leaf Curl",
+      "Cercospora Leaf Spot / Anthracnose"
+    ],
+    "vulnerabilities_te": [
+      "ఆకు ముడత వైరస్ (CLCV)",
+      "నారుకుళ్ళు / కాలర్ రాట్",
+      "తామర పురుగులు & నల్లి",
+      "ఆకు మచ్చ / కొమ్మ ఎండు"
+    ],
+    "recommended_recipes": [
+      "banana-peel-potassium",
+      "cow-dung-vermicompost-tea",
+      "chulha-wood-ash-eggshell",
+      "onion-garlic-antifungal-rinse"
+    ]
+  },
+  {
+    "slug": "tomato",
+    "name": "Tomato",
+    "name_te": "టమాటా",
+    "category": "Solanaceae Fruit",
+    "category_te": "టమాటా జాతి",
+    "planting_method": "Nursery Pro-Tray",
+    "planting_method_te": "ప్రో-ట్రే నర్సరీ",
+    "needs_trellis": true,
+    "days_to_germination": 6,
+    "days_to_transplant": 25,
+    "days_to_flowering": 45,
+    "days_to_first_harvest": 70,
+    "total_season_days": 140,
+    "spacing_cm": "60 x 45",
+    "plants_per_gunta": 370,
+    "trays_per_gunta_104": 3.8,
+    "basal_manure_kg_per_gunta": 300,
+    "neem_cake_kg_per_gunta": 5.5,
+    "trichoderma_g_per_gunta": 55,
+    "vulnerabilities": [
+      "Tomato Leaf Curl Virus (Whitefly)",
+      "Early / Late Blight",
+      "Root Rot / Bacterial Wilt",
+      "Blossom-End Rot (Ca Deficiency)"
+    ],
+    "vulnerabilities_te": [
+      "టమాటా ఆకు ముడత వైరస్",
+      "ఆకు మాడు తెగులు (Blight)",
+      "వేరు కుళ్ళు / బాక్టీరియా వడలు",
+      "కాయ అడుగు కుళ్ళు (కాల్షియం లోపం)"
+    ],
+    "recommended_recipes": [
+      "banana-peel-potassium",
+      "chulha-wood-ash-eggshell",
+      "cow-dung-vermicompost-tea",
+      "onion-garlic-antifungal-rinse"
+    ]
+  },
+  {
+    "slug": "brinjal",
+    "name": "Brinjal (Eggplant)",
+    "name_te": "వంకాయ",
+    "category": "Solanaceae Fruit",
+    "category_te": "వంగ జాతి",
+    "planting_method": "Nursery Pro-Tray",
+    "planting_method_te": "ప్రో-ట్రే నర్సరీ",
+    "needs_trellis": false,
+    "days_to_germination": 7,
+    "days_to_transplant": 30,
+    "days_to_flowering": 55,
+    "days_to_first_harvest": 80,
+    "total_season_days": 170,
+    "spacing_cm": "75 x 60",
+    "plants_per_gunta": 225,
+    "trays_per_gunta_104": 2.4,
+    "basal_manure_kg_per_gunta": 280,
+    "neem_cake_kg_per_gunta": 6.0,
+    "trichoderma_g_per_gunta": 55,
+    "vulnerabilities": [
+      "Shoot & Fruit Borer",
+      "Bacterial / Fusarium Wilt",
+      "Little Leaf (Mycoplasma)",
+      "Damping-Off / Collar Rot"
+    ],
+    "vulnerabilities_te": [
+      "కొమ్మ & కాయ తొలుచు పురుగు",
+      "వడలు తెగులు (Wilt)",
+      "వెర్రి తెగులు (Little Leaf)",
+      "నారుకుళ్ళు / కాలర్ రాట్"
+    ],
+    "recommended_recipes": [
+      "cow-dung-vermicompost-tea",
+      "banana-peel-potassium",
+      "onion-garlic-antifungal-rinse"
+    ]
+  },
+  {
+    "slug": "marigold",
+    "name": "Marigold",
+    "name_te": "బంతి పూలు",
+    "category": "Trap & Flower Crop",
+    "category_te": "పూల & ఎర పంట",
+    "planting_method": "Nursery Pro-Tray",
+    "planting_method_te": "ప్రో-ట్రే నర్సరీ",
+    "needs_trellis": false,
+    "days_to_germination": 5,
+    "days_to_transplant": 24,
+    "days_to_flowering": 48,
+    "days_to_first_harvest": 62,
+    "total_season_days": 120,
+    "spacing_cm": "45 x 30",
+    "plants_per_gunta": 740,
+    "trays_per_gunta_104": 7.5,
+    "basal_manure_kg_per_gunta": 200,
+    "neem_cake_kg_per_gunta": 4.0,
+    "trichoderma_g_per_gunta": 40,
+    "vulnerabilities": [
+      "Botrytis / Flower Blight",
+      "Spider Mites & Thrips",
+      "Root Rot (Waterlogging)",
+      "Alternaria Leaf Spot"
+    ],
+    "vulnerabilities_te": [
+      "పూల కుళ్ళు తెగులు",
+      "నల్లి & తామర పురుగులు",
+      "వేరు కుళ్ళు",
+      "ఆకు మచ్చ తెగులు"
+    ],
+    "recommended_recipes": [
+      "banana-peel-potassium",
+      "chulha-wood-ash-eggshell",
+      "onion-garlic-antifungal-rinse"
+    ]
+  },
+  {
+    "slug": "cucumber",
+    "name": "Cucumber",
+    "name_te": "దోసకాయ",
+    "category": "Cucurbit Vine",
+    "category_te": "దోస / తీగ జాతి",
+    "planting_method": "Direct Sowing",
+    "planting_method_te": "నేరుగా విత్తడం (ఎత్తు మళ్ళు)",
+    "needs_trellis": true,
+    "days_to_germination": 4,
+    "days_to_transplant": null,
+    "days_to_flowering": 32,
+    "days_to_first_harvest": 48,
+    "total_season_days": 95,
+    "spacing_cm": "150 x 45",
+    "plants_per_gunta": 150,
+    "trays_per_gunta_104": 0,
+    "basal_manure_kg_per_gunta": 250,
+    "neem_cake_kg_per_gunta": 5.0,
+    "trichoderma_g_per_gunta": 50,
+    "vulnerabilities": [
+      "Downy Mildew",
+      "Powdery Mildew",
+      "Root Rot / Pythium (Raised Bed Check)",
+      "Mosaic Virus & Fruit Fly"
+    ],
+    "vulnerabilities_te": [
+      "బూజు తెగులు (Downy Mildew)",
+      "బూడిద తెగులు (Powdery Mildew)",
+      "వేరు కుళ్ళు",
+      "మొజాయిక్ వైరస్ & పండు ఈగ"
+    ],
+    "recommended_recipes": [
+      "onion-garlic-antifungal-rinse",
+      "banana-peel-potassium",
+      "chulha-wood-ash-eggshell"
+    ]
+  },
+  {
+    "slug": "bitter-gourd",
+    "name": "Bitter Gourd",
+    "name_te": "కాకరకాయ",
+    "category": "Cucurbit Trellis",
+    "category_te": "తీగ జాతి (పందిరి)",
+    "planting_method": "Direct Sowing",
+    "planting_method_te": "నేరుగా విత్తడం (పందిరి)",
+    "needs_trellis": true,
+    "days_to_germination": 6,
+    "days_to_transplant": null,
+    "days_to_flowering": 38,
+    "days_to_first_harvest": 56,
+    "total_season_days": 120,
+    "spacing_cm": "200 x 60",
+    "plants_per_gunta": 85,
+    "trays_per_gunta_104": 0,
+    "basal_manure_kg_per_gunta": 300,
+    "neem_cake_kg_per_gunta": 5.5,
+    "trichoderma_g_per_gunta": 50,
+    "vulnerabilities": [
+      "Downy & Powdery Mildew",
+      "Melon Fruit Fly",
+      "Fusarium Wilt / Root Rot",
+      "Mosaic Virus"
+    ],
+    "vulnerabilities_te": [
+      "బూజు & బూడిద తెగులు",
+      "పండు ఈగ (Fruit Fly)",
+      "వడలు & వేరు కుళ్ళు",
+      "మొజాయిక్ వైరస్"
+    ],
+    "recommended_recipes": [
+      "banana-peel-potassium",
+      "onion-garlic-antifungal-rinse",
+      "cow-dung-vermicompost-tea"
+    ]
+  },
+  {
+    "slug": "bottle-gourd",
+    "name": "Bottle Gourd",
+    "name_te": "సొరకాయ",
+    "category": "Cucurbit Trellis",
+    "category_te": "తీగ జాతి (పందిరి)",
+    "planting_method": "Direct Sowing",
+    "planting_method_te": "నేరుగా విత్తడం (పందిరి)",
+    "needs_trellis": true,
+    "days_to_germination": 6,
+    "days_to_transplant": null,
+    "days_to_flowering": 42,
+    "days_to_first_harvest": 62,
+    "total_season_days": 130,
+    "spacing_cm": "240 x 75",
+    "plants_per_gunta": 56,
+    "trays_per_gunta_104": 0,
+    "basal_manure_kg_per_gunta": 320,
+    "neem_cake_kg_per_gunta": 6.0,
+    "trichoderma_g_per_gunta": 55,
+    "vulnerabilities": [
+      "Powdery & Downy Mildew",
+      "Anthracnose / Gummy Stem Blight",
+      "Root Rot (Waterlogging)",
+      "Red Pumpkin Beetle & Fruit Fly"
+    ],
+    "vulnerabilities_te": [
+      "బూడిద & బూజు తెగులు",
+      "కాండం జిగురు తెగులు / ఆంత్రాక్నోస్",
+      "వేరు కుళ్ళు",
+      "ఎర్ర గుమ్మడి పురుగు & పండు ఈగ"
+    ],
+    "recommended_recipes": [
+      "banana-peel-potassium",
+      "chulha-wood-ash-eggshell",
+      "onion-garlic-antifungal-rinse"
+    ]
+  },
+  {
+    "slug": "ridge-gourd",
+    "name": "Ridge Gourd",
+    "name_te": "బీరకాయ",
+    "category": "Cucurbit Trellis",
+    "category_te": "తీగ జాతి (పందిరి)",
+    "planting_method": "Direct Sowing",
+    "planting_method_te": "నేరుగా విత్తడం (పందిరి)",
+    "needs_trellis": true,
+    "days_to_germination": 5,
+    "days_to_transplant": null,
+    "days_to_flowering": 36,
+    "days_to_first_harvest": 55,
+    "total_season_days": 115,
+    "spacing_cm": "200 x 60",
+    "plants_per_gunta": 85,
+    "trays_per_gunta_104": 0,
+    "basal_manure_kg_per_gunta": 280,
+    "neem_cake_kg_per_gunta": 5.0,
+    "trichoderma_g_per_gunta": 50,
+    "vulnerabilities": [
+      "Downy Mildew (High Humidity)",
+      "Powdery Mildew",
+      "Root Rot / Collar Rot",
+      "Leaf Miner & Fruit Fly"
+    ],
+    "vulnerabilities_te": [
+      "బూజు తెగులు (అధిక తేమ)",
+      "బూడిద తెగులు",
+      "వేరు / కాలర్ కుళ్ళు",
+      "ఆకు తొలుచు పురుగు & పండు ఈగ"
+    ],
+    "recommended_recipes": [
+      "onion-garlic-antifungal-rinse",
+      "banana-peel-potassium",
+      "cow-dung-vermicompost-tea"
+    ]
+  },
+  {
+    "slug": "chikkudu",
+    "name": "Chikkudu / Field Bean",
+    "name_te": "చిక్కుడు కాయ",
+    "category": "Legume Trellis",
+    "category_te": "చిక్కుడు / పందిరి జాతి",
+    "planting_method": "Direct Sowing",
+    "planting_method_te": "నేరుగా విత్తడం (పందిరి)",
+    "needs_trellis": true,
+    "days_to_germination": 5,
+    "days_to_transplant": null,
+    "days_to_flowering": 45,
+    "days_to_first_harvest": 68,
+    "total_season_days": 135,
+    "spacing_cm": "150 x 45",
+    "plants_per_gunta": 150,
+    "trays_per_gunta_104": 0,
+    "basal_manure_kg_per_gunta": 200,
+    "neem_cake_kg_per_gunta": 4.5,
+    "trichoderma_g_per_gunta": 45,
+    "vulnerabilities": [
+      "Aphids (Black Bean Aphid)",
+      "Pod Borer",
+      "Rust & Cercospora Leaf Spot",
+      "Root Rot (Wet Soil)"
+    ],
+    "vulnerabilities_te": [
+      "పేనుబంక (Aphids)",
+      "కాయ తొలుచు పురుగు",
+      "తుప్పు & ఆకు మచ్చ తెగులు",
+      "వేరు కుళ్ళు"
+    ],
+    "recommended_recipes": [
+      "banana-peel-potassium",
+      "chulha-wood-ash-eggshell",
+      "onion-garlic-antifungal-rinse"
+    ]
+  },
+  {
+    "slug": "amaranthus",
+    "name": "Amaranthus",
+    "name_te": "తోటకూర",
+    "category": "Leafy Vegetable",
+    "category_te": "ఆకుకూర",
+    "planting_method": "Direct Sowing",
+    "planting_method_te": "నేరుగా విత్తడం (మళ్ళు)",
+    "needs_trellis": false,
+    "days_to_germination": 3,
+    "days_to_transplant": null,
+    "days_to_flowering": 38,
+    "days_to_first_harvest": 25,
+    "total_season_days": 55,
+    "spacing_cm": "20 x 10",
+    "plants_per_gunta": 5000,
+    "trays_per_gunta_104": 0,
+    "basal_manure_kg_per_gunta": 220,
+    "neem_cake_kg_per_gunta": 4.0,
+    "trichoderma_g_per_gunta": 45,
+    "vulnerabilities": [
+      "White Rust (Albugo)",
+      "Leaf Webber / Caterpillar",
+      "Damping-Off (Excess Moisture)",
+      "Stem Weevil"
+    ],
+    "vulnerabilities_te": [
+      "తెల్ల తుప్పు తెగులు (White Rust)",
+      "ఆకు చుట్టు పురుగు",
+      "నారుకుళ్ళు (అధిక తేమ)",
+      "కాండం పురుగు"
+    ],
+    "recommended_recipes": [
+      "cow-dung-vermicompost-tea",
+      "onion-garlic-antifungal-rinse"
+    ]
+  },
+  {
+    "slug": "spinach",
+    "name": "Spinach (Palak)",
+    "name_te": "పాలకూర",
+    "category": "Leafy Vegetable",
+    "category_te": "ఆకుకూర",
+    "planting_method": "Direct Sowing",
+    "planting_method_te": "నేరుగా విత్తడం (మళ్ళు)",
+    "needs_trellis": false,
+    "days_to_germination": 5,
+    "days_to_transplant": null,
+    "days_to_flowering": 45,
+    "days_to_first_harvest": 30,
+    "total_season_days": 65,
+    "spacing_cm": "20 x 10",
+    "plants_per_gunta": 5000,
+    "trays_per_gunta_104": 0,
+    "basal_manure_kg_per_gunta": 220,
+    "neem_cake_kg_per_gunta": 4.0,
+    "trichoderma_g_per_gunta": 45,
+    "vulnerabilities": [
+      "Downy Mildew",
+      "Cercospora Leaf Spot",
+      "Damping-Off / Root Rot",
+      "Aphids & Leaf Miner"
+    ],
+    "vulnerabilities_te": [
+      "బూజు తెగులు (Downy Mildew)",
+      "ఆకు మచ్చ తెగులు",
+      "వేరు కుళ్ళు / నారుకుళ్ళు",
+      "పేనుబంక & ఆకు తొలుచు పురుగు"
+    ],
+    "recommended_recipes": [
+      "cow-dung-vermicompost-tea",
+      "onion-garlic-antifungal-rinse"
+    ]
+  },
+  {
+    "slug": "paddy",
+    "name": "Paddy (Rice)",
+    "name_te": "వరి (Paddy)",
+    "category": "Cereal Grain",
+    "category_te": "ధాన్యపు పంట",
+    "planting_method": "Nursery Bed → Transplanted",
+    "planting_method_te": "నారుమడి → దమ్ము పొలంలో నాటు",
+    "needs_trellis": false,
+    "days_to_germination": 5,
+    "days_to_transplant": 23,
+    "days_to_flowering": 82,
+    "days_to_first_harvest": 118,
+    "total_season_days": 125,
+    "spacing_cm": "20 x 15",
+    "plants_per_gunta": 3330,
+    "trays_per_gunta_104": 0,
+    "basal_manure_kg_per_gunta": 250,
+    "neem_cake_kg_per_gunta": 5.0,
+    "trichoderma_g_per_gunta": 50,
+    "vulnerabilities": [
+      "Blast (Magnaporthe)",
+      "Bacterial Leaf Blight / Sheath Blight",
+      "Brown Planthopper (BPH) & Stem Borer",
+      "Nursery Collar / Root Rot"
+    ],
+    "vulnerabilities_te": [
+      "అగ్గి తెగులు (Blast)",
+      "బాక్టీరియా ఆకు ఎండు / పొట్టకుళ్ళు",
+      "సుడి దోమ (BPH) & కాండం తొలుచు పురుగు",
+      "నారుమడి కాలర్ / వేరు కుళ్ళు"
+    ],
+    "recommended_recipes": [
+      "cow-dung-vermicompost-tea",
+      "banana-peel-potassium",
+      "chulha-wood-ash-eggshell",
+      "onion-garlic-antifungal-rinse"
+    ]
+  },
+  {
+    "slug": "corn",
+    "name": "Corn (Maize)",
+    "name_te": "మొక్కజొన్న (Maize)",
+    "category": "Cereal / Hybrid (e.g. Dekalb DKC 9217)",
+    "category_te": "మొక్కజొన్న (హైబ్రిడ్: Dekalb DKC 9217)",
+    "planting_method": "Direct Sowing (Ridges & Furrows)",
+    "planting_method_te": "బోదెలు & కాలువలపై నేరుగా విత్తడం",
+    "needs_trellis": false,
+    "days_to_germination": 6,
+    "days_to_transplant": null,
+    "days_to_flowering": 50,
+    "days_to_first_harvest": 105,
+    "total_season_days": 115,
+    "spacing_cm": "60 x 20",
+    "plants_per_gunta": 840,
+    "trays_per_gunta_104": 0,
+    "basal_manure_kg_per_gunta": 250,
+    "neem_cake_kg_per_gunta": 5.0,
+    "trichoderma_g_per_gunta": 50,
+    "vulnerabilities": [
+      "Fall Armyworm (FAW) & Stem Borer",
+      "Turcicum Leaf Blight",
+      "Charcoal Rot / Stalk Rot",
+      "Seedling Damping-Off"
+    ],
+    "vulnerabilities_te": [
+      "కత్తెర పురుగు (Fall Armyworm) & కాండం పురుగు",
+      "టర్సికమ్ ఆకు ఎండు తెగులు",
+      "బొగ్గు కుళ్ళు / కాండం కుళ్ళు (Stalk Rot)",
+      "మొలక దశ నారుకుళ్ళు"
+    ],
+    "recommended_recipes": [
+      "cow-dung-vermicompost-tea",
+      "banana-peel-potassium",
+      "chulha-wood-ash-eggshell",
+      "onion-garlic-antifungal-rinse"
+    ]
+  }
+]

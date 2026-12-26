@@ -1,0 +1,149 @@
+[
+  {
+    "id": 1,
+    "slug": "banana-peel-potassium",
+    "name": "Banana Peel Liquid Potassium Fertilizer",
+    "name_te": "అరటి తొక్కల పొటాషియం ద్రావణం",
+    "stage_fit": "Hardening, Flowering & Pod Fill (Day 20+)",
+    "stage_fit_te": "నారు గట్టిపడటం, పూత & కాయ పెరుగుదల (20వ రోజు నుండి)",
+    "fermentation_hours": 48,
+    "base_unit_type": "trays",
+    "base_unit_value": 10.0,
+    "water_liters_per_base": 5.0,
+    "dilution_ratio": "1:10 with clean water",
+    "dilution_ratio_te": "మంచి నీటితో 1:10 నిష్పత్తిలో కలపండి",
+    "ingredients": [
+      { "name": "Ripe Banana Peels (chopped)", "name_te": "పండిన అరటి తొక్కలు (తరిగినవి)", "amount": 500, "unit": "g" },
+      { "name": "Organic Jaggery (Bellam)", "name_te": "ఆర్గానిక్ బెల్లం", "amount": 50, "unit": "g" },
+      { "name": "Chlorine-free Water", "name_te": "మంచి నీరు", "amount": 5, "unit": "L" }
+    ],
+    "steps": [
+      "Chop ripe banana peels into 2 cm pieces and place in a clean plastic bucket.",
+      "Dissolve jaggery in 5 L water and pour over peels; cover loosely with breathable cloth.",
+      "Stir twice daily for 48 hours in shade until sweet-tangy fermentation bubbles appear.",
+      "Strain liquid through cotton cloth, dilute 1:10 with water, and mist or drench root zone."
+    ],
+    "steps_te": [
+      "అరటి తొక్కలను 2 సెం.మీ ముక్కలుగా తరిగి శుభ్రమైన బకెట్లో వేయండి.",
+      "5 లీటర్ల నీటిలో బెల్లం కరిగించి తొక్కలపై పోసి నూలు గుడ్డతో వదులుగా కప్పండి.",
+      "నీడలో 48 గంటల పాటు రోజుకు రెండుసార్లు కలుపుతూ పులియబెట్టండి.",
+      "గుడ్డతో వడకట్టి 1:10 నిష్పత్తిలో నీటితో కలిపి వేర్ల వద్ద లేదా ఆకులపై పిచికారీ చేయండి."
+    ],
+    "benefits": "Boosts potassium (K) for thicker stems, flower retention, and glossy dark-green chillies.",
+    "benefits_te": "కాండం బలంగా పెరగడానికి, పూత నిలవడానికి మరియు మిరప కాయలు నిగనిగలాడటానికి పొటాషియం అందిస్తుంది.",
+    "youtube_video_id": "QgNf8QoBttI",
+    "youtube_title": "Banana Peel Liquid Potassium Fertilizer — Homemade Organic Booster",
+    "youtube_title_te": "మిరప మొక్కలకు ఇంట్లోనే అరటి తొక్కల పొటాషియం ఎరువు తయారీ",
+    "beneficial_crops": ["green-chilli", "tomato", "brinjal", "marigold", "cucumber", "bitter-gourd", "bottle-gourd", "ridge-gourd", "chikkudu", "paddy", "corn"]
+  },
+  {
+    "id": 2,
+    "slug": "cow-dung-vermicompost-tea",
+    "name": "Cow Dung / Vermicompost Tea & Liquid Manure",
+    "name_te": "దేశీ ఆవు పేడ / వర్మీకంపోస్ట్ టీ",
+    "stage_fit": "Vegetative Flush & Post-Transplant Root Boost",
+    "stage_fit_te": "ఆకు పెరుగుదల & నాటు వేసిన తర్వాత వేర్ల బలం",
+    "fermentation_hours": 72,
+    "base_unit_type": "gunta",
+    "base_unit_value": 1.0,
+    "water_liters_per_base": 20.0,
+    "dilution_ratio": "1:10 via drip or root drench",
+    "dilution_ratio_te": "డ్రిప్ లేదా వేర్ల వద్ద 1:10 నిష్పత్తిలో వాడండి",
+    "ingredients": [
+      { "name": "Fresh Desi Cow Dung or Vermicompost", "name_te": "తాజా దేశీ ఆవు పేడ లేదా వర్మీకంపోస్ట్", "amount": 2.0, "unit": "kg" },
+      { "name": "Jaggery + Besan (Gram Flour)", "name_te": "బెల్లం + శనగపిండి", "amount": 100, "unit": "g" },
+      { "name": "Water in Barrel", "name_te": "డ్రమ్ములో నీరు", "amount": 20, "unit": "L" }
+    ],
+    "steps": [
+      "Tie vermicompost/cow dung inside a porous gunny cloth bag and suspend in 20 L water.",
+      "Add jaggery and besan to feed beneficial rhizosphere microbes.",
+      "Stir clockwise 3 minutes morning and evening for 72 hours (or aerate).",
+      "Remove bag, dilute 1:10, and apply around root collar or inject into drip venturi."
+    ],
+    "steps_te": [
+      "వర్మీకంపోస్ట్/పేడను గోనె సంచిలో కట్టి 20 లీటర్ల నీటి డ్రమ్ములో వేలాడదీయండి.",
+      "సూక్ష్మజీవుల వృద్ధికి బెల్లం మరియు శనగపిండిని నీటిలో కలపండి.",
+      "72 గంటల పాటు ఉదయం, సాయంత్రం 3 నిమిషాలు సవ్యదిశలో కలుపుతూ ఉండండి.",
+      "సంచిని తీసివేసి 1:10 నిష్పత్తిలో నీటితో కలిపి డ్రిప్ లేదా వేర్ల వద్ద పోయండి."
+    ],
+    "benefits": "Supplies bio-available nitrogen, humic acids, and beneficial microbes for rapid root establishment.",
+    "benefits_te": "నత్రజని, హ్యూమిక్ ఆమ్లాలు మరియు మేలు చేసే సూక్ష్మజీవులను అందించి వేర్లు వేగంగా పెరిగేలా చేస్తుంది.",
+    "youtube_video_id": "m4GVHGUfq3k",
+    "youtube_title": "How to Make Cow Dung / Vermicompost Tea Liquid Manure",
+    "youtube_title_te": "మిరప నర్సరీ & పొలానికి వర్మీకంపోస్ట్ & ఆవు పేడ టీ తయారీ విధానం",
+    "beneficial_crops": ["amaranthus", "spinach", "green-chilli", "tomato", "brinjal", "bitter-gourd", "ridge-gourd", "paddy", "corn"]
+  },
+  {
+    "id": 3,
+    "slug": "chulha-wood-ash-eggshell",
+    "name": "Chulha Wood Ash Potassium Tea & Eggshell Calcium",
+    "name_te": "పొయ్యి బూడిద పొటాషియం టీ & గుడ్డు పెంకుల కాల్షియం",
+    "stage_fit": "Nursery Stem Hardening & Blossom-End Protection",
+    "stage_fit_te": "నారు కాండం గట్టిపడటం & కాల్షియం లోప నివారణ",
+    "fermentation_hours": 48,
+    "base_unit_type": "trays",
+    "base_unit_value": 10.0,
+    "water_liters_per_base": 4.0,
+    "dilution_ratio": "1:15 clear supernatant only",
+    "dilution_ratio_te": "పై తేట నీటిని మాత్రమే 1:15 నిష్పత్తిలో వాడండి",
+    "ingredients": [
+      { "name": "Sieved Hardwood Chulha Ash", "name_te": "జల్లించిన కట్టెల పొయ్యి బూడిద", "amount": 250, "unit": "g" },
+      { "name": "Roasted Crushed Eggshells", "name_te": "వేయించి పొడి చేసిన కోడిగుడ్డు పెంకులు", "amount": 60, "unit": "g" },
+      { "name": "Lemon Juice / Natural Vinegar", "name_te": "నిమ్మరసం లేదా సహజ వెనిగర్", "amount": 120, "unit": "ml" },
+      { "name": "Clean Water", "name_te": "శుభ్రమైన నీరు", "amount": 4, "unit": "L" }
+    ],
+    "steps": [
+      "React crushed roasted eggshells with lemon juice/vinegar in a glass jar for 48 hours until fizz stops (water-soluble Calcium Acetate).",
+      "Separately soak sieved wood ash in 4 L water for 24 hours; let ash settle completely.",
+      "Decant ONLY the clear ash water (never mix undiluted ash slurry with acid), dilute 1:15 for K foliar spray.",
+      "Use Calcium Acetate separately at 2 ml/L water to stop tip curl and fruit rot."
+    ],
+    "steps_te": [
+      "పొడి చేసిన గుడ్డు పెంకులను నిమ్మరసం/వెనిగర్‌లో 48 గంటలు నానబెట్టి నీటిలో కరిగే కాల్షియం తయారు చేయండి.",
+      "విడిగా జల్లించిన బూడిదను 4 లీటర్ల నీటిలో 24 గంటలు నానబెట్టి అడుగుకు చేరే వరకు ఉంచండి.",
+      "పై తేట బూడిద నీటిని మాత్రమే 1:15 నిష్పత్తిలో కలిపి పొటాషియం కోసం పిచికారీ చేయండి.",
+      "కాల్షియం ద్రావణాన్ని విడిగా లీటర్ నీటికి 2 మి.లీ చొప్పున పిచికారీ చేయండి."
+    ],
+    "benefits": "Hardens cell walls against fungal entry, prevents Ca deficiency curl, and boosts heat tolerance.",
+    "benefits_te": "ఆకు కణాలను దృఢంగా చేసి ఫంగస్ రాకుండా ఆపుతుంది మరియు వేడిని తట్టుకునే శక్తినిస్తుంది.",
+    "youtube_video_id": "dXe3F1ukmQo",
+    "youtube_title": "Wood Ash Potassium & Eggshell Calcium Homemade Spray",
+    "youtube_title_te": "కోడిగుడ్డు పెంకుల కాల్షియం & పొయ్యి బూడిద ఎరువు తయారీ",
+    "beneficial_crops": ["tomato", "green-chilli", "marigold", "cucumber", "bottle-gourd", "chikkudu", "paddy", "corn"]
+  },
+  {
+    "id": 4,
+    "slug": "onion-garlic-antifungal-rinse",
+    "name": "Onion/Garlic Skin Antifungal Drench",
+    "name_te": "ఉల్లిపాయ / వెల్లుల్లి తొక్కల ఫంగస్ నివారణ కషాయం",
+    "stage_fit": "High-Humidity Nursery & Cercospora Prevention",
+    "stage_fit_te": "అధిక తేమ సమయంలో నారుకుళ్ళు & ఆకుమచ్చ నివారణ",
+    "fermentation_hours": 48,
+    "base_unit_type": "trays",
+    "base_unit_value": 10.0,
+    "water_liters_per_base": 3.0,
+    "dilution_ratio": "1:5 mist spray or collar drench",
+    "dilution_ratio_te": "1:5 నిష్పత్తిలో నీటితో కలిపి పిచికారీ/డ్రెంచింగ్ చేయండి",
+    "ingredients": [
+      { "name": "Dry Red Onion Skins", "name_te": "ఎర్ర ఉల్లిపాయ తొక్కలు", "amount": 150, "unit": "g" },
+      { "name": "Crushed Garlic Cloves + Skins", "name_te": "దంచిన వెల్లుల్లి రెబ్బలు & తొక్కలు", "amount": 80, "unit": "g" },
+      { "name": "Water", "name_te": "నీరు", "amount": 3, "unit": "L" }
+    ],
+    "steps": [
+      "Steep red onion skins and crushed garlic in 3 L water for 48 hours in a covered bucket.",
+      "Strain carefully through fine muslin cloth so mist nozzles do not clog.",
+      "Dilute 1:5 with water and drench pro-tray collars early morning before humid spells."
+    ],
+    "steps_te": [
+      "ఉల్లిపాయ తొక్కలు మరియు దంచిన వెల్లుల్లిని 3 లీటర్ల నీటిలో 48 గంటలు మూత పెట్టి నానబెట్టండి.",
+      "నాజిల్ మూసుకుపోకుండా సన్నని గుడ్డతో జాగ్రత్తగా వడకట్టండి.",
+      "1:5 నిష్పత్తిలో నీటితో కలిపి వర్షం/తేమ రాకముందే ఉదయాన్నే మొక్కల మొదళ్ళపై పిచికారీ చేయండి."
+    ],
+    "benefits": "Natural allicin & quercetin bio-fungicide suppresses Pythium damping-off and Cercospora leaf spots.",
+    "benefits_te": "సహజసిద్ధమైన అల్లిసిన్ & క్వెర్సెటిన్ ద్వారా నారుకుళ్ళు మరియు ఆకుమచ్చ తెగుళ్ళను నివారిస్తుంది.",
+    "youtube_video_id": "L3M30lFYaJk",
+    "youtube_title": "Onion Peel & Garlic Skin Natural Antifungal Drench",
+    "youtube_title_te": "నారుమడిలో ఫంగస్ నివారణకు ఉల్లి & వెల్లుల్లి తొక్కల కషాయం",
+    "beneficial_crops": ["green-chilli", "tomato", "brinjal", "marigold", "cucumber", "bitter-gourd", "bottle-gourd", "ridge-gourd", "chikkudu", "amaranthus", "spinach", "paddy", "corn"]
+  }
+]

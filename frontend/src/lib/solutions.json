@@ -1,0 +1,307 @@
+{
+  "Healthy Leaf": {
+    "predicted_class": "Healthy Leaf",
+    "predicted_class_te": "ఆరోగ్యకరమైన ఆకు",
+    "meaning": "Vibrant green chlorophyll leaf with no viral curling, fungal spots, or collar rot lesions.",
+    "meaning_te": "వైరస్ ముడత, ఫంగస్ మచ్చలు లేదా నారుకుళ్ళు లేని ఆరోగ్యకరమైన పచ్చని ఆకు.",
+    "severity": "None",
+    "organic_treatment": [
+      "Continue morning mist watering and weekly neem oil (1500 ppm @ 2 ml/L) preventive mist.",
+      "Apply diluted vermicompost tea (1:10) during routine fertigation."
+    ],
+    "organic_treatment_te": [
+      "ఉదయం తేలికపాటి నీటి పిచికారీ మరియు వారానికి ఒకసారి వేప నూనె (2 మి.లీ/లీటర్) నివారణ పిచికారీ కొనసాగించండి.",
+      "సాధారణ ఎరువుల షెడ్యూల్‌లో పలుచన చేసిన వర్మీకంపోస్ట్ టీ (1:10) వాడండి."
+    ],
+    "chemical_treatment": [
+      "No chemical intervention needed. Maintain yellow sticky-trap monitoring."
+    ],
+    "chemical_treatment_te": [
+      "రసాయన మందులు అవసరం లేదు. పసుపు జిగురు అట్టల పర్యవేక్షణ కొనసాగించండి."
+    ]
+  },
+  "Chilli Leaf Curl Virus (CLCV)": {
+    "predicted_class": "Chilli Leaf Curl Virus (CLCV)",
+    "predicted_class_te": "మిరప ఆకు ముడత వైరస్ (CLCV)",
+    "meaning": "Upward/inward leaf curling, vein clearing, and stunted shoots transmitted by whiteflies.",
+    "meaning_te": "తెల్లదోమ ద్వారా వ్యాపించే ఆకు ముడత వైరస్; ఆకులు ముడుచుకుని మొక్క ఎదుగుదల ఆగిపోతుంది.",
+    "severity": "Critical",
+    "organic_treatment": [
+      "Immediately rogue and destroy severely curled seedlings/plants in sealed bag away from nursery.",
+      "Spray cold-pressed Neem Oil 1500 ppm (3 ml/L) + soapnut surfactant on leaf undersides to repel whiteflies.",
+      "Hang 4–6 yellow sticky traps per 104-tray rack or per Gunta to capture whitefly vectors."
+    ],
+    "organic_treatment_te": [
+      "తీవ్రంగా ఆకు ముడత వచ్చిన మొక్కలను వెంటనే పీకి నర్సరీ నుండి దూరంగా నాశనం చేయండి.",
+      "తెల్లదోమను నివారించడానికి వేప నూనె 1500 ppm (3 మి.లీ/లీటర్) ఆకుల అడుగు భాగంలో పిచికారీ చేయండి.",
+      "తెల్లదోమలను పట్టుకోవడానికి గుంటకు లేదా ట్రేల రాక్‌కు 4–6 పసుపు జిగురు అట్టలు కట్టండి."
+    ],
+    "chemical_treatment": [
+      "Vector control: Imidacloprid 17.8% SL @ 0.3 ml/L OR Thiamethoxam 25% WG @ 0.25 g/L.",
+      "Rotate with Diafenthiuron 50% WP @ 1.0 g/L after 7 days to prevent whitefly resistance."
+    ],
+    "chemical_treatment_te": [
+      "వాహక నియంత్రణ: ఇమిడాక్లోప్రిడ్ 17.8% SL @ 0.3 మి.లీ/లీటర్ లేదా థయోమెథాక్సామ్ 25% WG @ 0.25 గ్రా/లీటర్ పిచికారీ చేయండి.",
+      "7 రోజుల తర్వాత నిరోధకత రాకుండా డైఫెంథియురాన్ 50% WP @ 1.0 గ్రా/లీటర్ మార్చి వాడండి."
+    ]
+  },
+  "Nursery Damping-Off / Collar Rot (Pythium / Phytophthora)": {
+    "predicted_class": "Nursery Damping-Off / Collar Rot (Pythium / Phytophthora)",
+    "predicted_class_te": "నర్సరీ నారుకుళ్ళు / కాలర్ రాట్ (పైథియం / ఫైటోఫ్తోరా)",
+    "meaning": "Water-soaked dark stem base near cocopeat causing seedlings to pinch, wilt, and topple over.",
+    "meaning_te": "కోకోపీట్ వద్ద కాండం నల్లబడి కుళ్ళిపోవడం వల్ల మొలకలు వాలిపోయి పడిపోతున్నాయి.",
+    "severity": "Critical",
+    "organic_treatment": [
+      "Stop overhead evening misting immediately; shift pro-trays to dry ventilated bench.",
+      "Drench root zone with Onion/Garlic skin antifungal decoction (1:5) or Trichoderma viride @ 5 g/L.",
+      "Dust dry Chulha wood ash lightly around stem base to absorb excess collar moisture."
+    ],
+    "organic_treatment_te": [
+      "సాయంత్రం నీటి పిచికారీని వెంటనే ఆపండి; ప్రో-ట్రేలను గాలి తగిలే పొడి ప్రదేశంలో ఉంచండి.",
+      "వేర్ల వద్ద ఉల్లిపాయ/వెల్లుల్లి తొక్కల కషాయం (1:5) లేదా ట్రైకోడెర్మా విరిడి @ 5 గ్రా/లీటర్ డ్రెంచింగ్ చేయండి.",
+      "కాండం మొదట్లో తేమ తగ్గడానికి పొడి కట్టెల పొయ్యి బూడిదను కొద్దిగా చల్లండి."
+    ],
+    "chemical_treatment": [
+      "Drench affected pro-tray cells with Metalaxyl-M 4% + Mancozeb 64% WP @ 2.0 g/L.",
+      "Follow up with Copper Oxychloride 50% WP @ 2.5 g/L around healthy border trays."
+    ],
+    "chemical_treatment_te": [
+      "ప్రభావితమైన ప్రో-ట్రే గుంటలలో మెటాలాక్సిల్-M 4% + మాంకోజెబ్ 64% WP @ 2.0 గ్రా/లీటర్ ద్రావణాన్ని పోయండి.",
+      "పక్కనున్న ఆరోగ్యకరమైన ట్రేలకు కాపర్ ఆక్సీక్లోరైడ్ 50% WP @ 2.5 గ్రా/లీటర్ డ్రెంచింగ్ చేయండి."
+    ]
+  },
+  "Cercospora Leaf Spot / Anthracnose": {
+    "predicted_class": "Cercospora Leaf Spot / Anthracnose",
+    "predicted_class_te": "సెర్కోస్పోరా ఆకు మచ్చ / ఆంత్రాక్నోస్ (కొమ్మ ఎండు)",
+    "meaning": "Circular brown/grey frog-eye leaf spots or sunken dark lesions triggered by humid foliage.",
+    "meaning_te": "అధిక తేమ వల్ల ఆకులపై గోధుమ రంగు గుండ్రని మచ్చలు లేదా ఎండు తెగులు ఏర్పడుతున్నాయి.",
+    "severity": "High",
+    "organic_treatment": [
+      "Remove spotted lower leaves and avoid wetting foliage during afternoon/evening.",
+      "Spray fermented Onion & Garlic peel antifungal rinse (1:5) + 5 ml/L buttermilk spray.",
+      "Apply Chulha wood ash potassium tea to strengthen leaf cuticle."
+    ],
+    "organic_treatment_te": [
+      "మచ్చలు ఉన్న కింది ఆకులను తొలగించి సాయంత్రం ఆకులు తడవకుండా చూడండి.",
+      "పులియబెట్టిన ఉల్లిపాయ & వెల్లుల్లి తొక్కల కషాయం (1:5) + మజ్జిగ (5 మి.లీ/లీటర్) పిచికారీ చేయండి.",
+      "ఆకు పొరను బలోపేతం చేయడానికి పొయ్యి బూడిద పొటాషియం టీని పిచికారీ చేయండి."
+    ],
+    "chemical_treatment": [
+      "Spray Azoxystrobin 18.2% + Difenoconazole 11.4% SC @ 1.0 ml/L.",
+      "Alternative: Carbendazim 12% + Mancozeb 63% WP @ 2.0 g/L at 10-day interval."
+    ],
+    "chemical_treatment_te": [
+      "అజోక్సిస్ట్రోబిన్ 18.2% + డైఫెనోకొనజోల్ 11.4% SC @ 1.0 మి.లీ/లీటర్ పిచికారీ చేయండి.",
+      "ప్రత్యామ్నాయం: కార్బెండజిమ్ 12% + మాంకోజెబ్ 63% WP @ 2.0 గ్రా/లీటర్ 10 రోజుల విరామంలో వాడండి."
+    ]
+  },
+  "Thrips / Mite Leaf Curling Damage": {
+    "predicted_class": "Thrips / Mite Leaf Curling Damage",
+    "predicted_class_te": "తామర పురుగులు / నల్లి వల్ల ఆకు పైకి ముడుచుకోవడం",
+    "meaning": "Sap-sucking thrips/mites cause silvery undersides and upward (boat-like) or downward leaf curling.",
+    "meaning_te": "తామర పురుగులు / నల్లి ఆకు రసాన్ని పీల్చడం వల్ల ఆకులు పడవలా పైకి లేదా కిందికి ముడుచుకుంటున్నాయి.",
+    "severity": "High",
+    "organic_treatment": [
+      "Spray Neem Seed Kernel Extract (NSKE 5%) or Neem Oil 3 ml/L + Garlic-Chilli extract.",
+      "Check upward boat-shaped leaf curl and install blue + yellow sticky traps.",
+      "Increase morning overhead mist slightly to disrupt mite colonies on dry days."
+    ],
+    "organic_treatment_te": [
+      "వేప గింజల కషాయం (NSKE 5%) లేదా వేప నూనె 3 మి.లీ/లీటర్ + వెల్లుల్లి-మిర్చి కషాయం పిచికారీ చేయండి.",
+      "ఆకులు పడవ ఆకారంలో పైకి ముడుచుకున్నాయో గమనించి నీలం + పసుపు జిగురు అట్టలు ఏర్పాటు చేయండి.",
+      "పొడి వాతావరణంలో నల్లిని తగ్గించడానికి ఉదయం తేలికపాటి నీటి తుంపర పిచికారీ చేయండి."
+    ],
+    "chemical_treatment": [
+      "For Thrips: Spinosad 45% SC @ 0.3 ml/L OR Fipronil 5% SC @ 1.5 ml/L.",
+      "For Mites (downward curl): Spiromesifen 22.9% SC @ 0.8 ml/L OR Abamectin 1.9% EC @ 0.5 ml/L."
+    ],
+    "chemical_treatment_te": [
+      "తామర పురుగులకు: స్పినోసాడ్ 45% SC @ 0.3 మి.లీ/లీటర్ లేదా ఫిప్రోనిల్ 5% SC @ 1.5 మి.లీ/లీటర్ వాడండి.",
+      "నల్లికి (కిందికి ముడత): స్పైరోమెసిఫెన్ 22.9% SC @ 0.8 మి.లీ/లీటర్ లేదా అబామెక్టిన్ 1.9% EC @ 0.5 మి.లీ/లీటర్ పిచికారీ చేయండి."
+    ]
+  },
+  "Nutrient Deficiency (N, K, Ca/Mg)": {
+    "predicted_class": "Nutrient Deficiency (N, K, Ca/Mg)",
+    "predicted_class_te": "పోషక లోపం (నత్రజని, పొటాషియం, కాల్షియం/మెగ్నీషియం)",
+    "meaning": "Uniform yellowing or interveinal chlorosis/tip burn caused by low N, K, or Ca/Mg uptake in cocopeat.",
+    "meaning_te": "కోకోపీట్‌లో నత్రజని, పొటాషియం లేదా కాల్షియం లోపం వల్ల ఆకులు పసుపు రంగులోకి మారుతున్నాయి.",
+    "severity": "Moderate",
+    "organic_treatment": [
+      "Foliar & drench Banana Peel Potassium Extract (1:10) + Eggshell Calcium vinegar extract (2 ml/L).",
+      "Apply Cow Dung / Vermicompost Tea (1:10) as root drench for N and micronutrients.",
+      "Check cocopeat EC/pH (target pH 6.0–6.5) so roots absorb Ca and Mg."
+    ],
+    "organic_treatment_te": [
+      "అరటి తొక్కల పొటాషియం ద్రావణం (1:10) + కోడిగుడ్డు పెంకుల కాల్షియం ద్రావణం (2 మి.లీ/లీటర్) వేర్లకు మరియు ఆకులకు ఇవ్వండి.",
+      "నత్రజని మరియు సూక్ష్మపోషకాల కోసం పేడ / వర్మీకంపోస్ట్ టీ (1:10) వేర్ల వద్ద పోయండి.",
+      "కాల్షియం, మెగ్నీషియం అందేందుకు కోకోపీట్ pH 6.0–6.5 వద్ద ఉందో లేదో తనిఖీ చేయండి."
+    ],
+    "chemical_treatment": [
+      "Foliar spray 19:19:19 NPK @ 3 g/L + Chelated Micronutrients @ 1 g/L.",
+      "For blossom/tip Ca deficiency: Calcium Nitrate @ 2 g/L drip or foliar spray."
+    ],
+    "chemical_treatment_te": [
+      "19:19:19 NPK @ 3 గ్రా/లీటర్ + సూక్ష్మపోషకాలు @ 1 గ్రా/లీటర్ ఆకులపై పిచికారీ చేయండి.",
+      "కాల్షియం లోపానికి: కాల్షియం నైట్రేట్ @ 2 గ్రా/లీటర్ డ్రిప్ లేదా పిచికారీ ద్వారా ఇవ్వండి."
+    ]
+  },
+  "Downy / Powdery Mildew (Cucurbits & Spinach)": {
+    "predicted_class": "Downy / Powdery Mildew (Cucurbits & Spinach)",
+    "predicted_class_te": "బూజు / బూడిద తెగులు (తీగ జాతి & పాలకూర)",
+    "meaning": "Yellow angular patches or white powdery fungal coating on Cucumber, Bitter/Bottle/Ridge Gourd, or Spinach leaves during humid spells.",
+    "meaning_te": "అధిక తేమ వల్ల దోస, కాకర, సొర, బీర లేదా పాలకూర ఆకులపై పసుపు లేదా తెల్లటి బూడిద మచ్చలు ఏర్పడుతున్నాయి.",
+    "severity": "High",
+    "organic_treatment": [
+      "Spray fermented Onion/Garlic skin rinse (1:5) + sour buttermilk (50 ml/L) early morning.",
+      "Prune heavily infected lower leaves & ensure vines are lifted onto trellis for airflow.",
+      "Apply Trichoderma viride @ 5 g/L + Chulha wood ash potassium tea (1:15)."
+    ],
+    "organic_treatment_te": [
+      "ఉల్లి/వెల్లుల్లి తొక్కల కషాయం (1:5) + పుల్లటి మజ్జిగ (50 మి.లీ/లీటర్) ఉదయాన్నే పిచికారీ చేయండి.",
+      "కింది వ్యాధి సోకిన ఆకులను తొలగించి తీగలను పందిరిపైకి ఎక్కించి గాలి తగిలేలా చూడండి.",
+      "ట్రైకోడెర్మా విరిడి @ 5 గ్రా/లీటర్ + పొయ్యి బూడిద ద్రావణం (1:15) పిచికారీ చేయండి."
+    ],
+    "chemical_treatment": [
+      "For Downy Mildew: Metalaxyl-M 4% + Mancozeb 64% WP @ 2.0 g/L.",
+      "For Powdery Mildew: Wettable Sulphur 80% WP @ 2.0 g/L OR Azoxystrobin 23% SC @ 1.0 ml/L."
+    ],
+    "chemical_treatment_te": [
+      "డౌనీ మిల్డ్యూ (బూజు తెగులు)కు: మెటాలాక్సిల్-M 4% + మాంకోజెబ్ 64% WP @ 2.0 గ్రా/లీటర్ పిచికారీ చేయండి.",
+      "బూడిద తెగులుకు: సల్ఫర్ 80% WP @ 2.0 గ్రా/లీటర్ లేదా అజోక్సిస్ట్రోబిన్ 23% SC @ 1.0 మి.లీ/లీటర్ వాడండి."
+    ]
+  },
+  "Fusarium / Bacterial Wilt & Root Rot": {
+    "predicted_class": "Fusarium / Bacterial Wilt & Root Rot",
+    "predicted_class_te": "వడలు తెగులు & వేరు కుళ్ళు",
+    "meaning": "Sudden daytime drooping of green plants due to blocked xylem or rotted roots from waterlogging in Brinjal, Tomato, Chilli, or Gourds.",
+    "meaning_te": "నీరు నిలిచి వేర్లు కుళ్ళిపోవడం వల్ల వంగ, టమాటా, మిరప లేదా తీగ జాతి మొక్కలు పగటిపూట వాలిపోతున్నాయి.",
+    "severity": "Critical",
+    "organic_treatment": [
+      "Stop borewell irrigation immediately and open raised-bed drainage channels.",
+      "Drench root zone with Trichoderma viride (10 g/L) + Pseudomonas fluorescens (10 g/L) + Neem Cake slurry.",
+      "Remove completely wilted plants with root soil to stop spread."
+    ],
+    "organic_treatment_te": [
+      "బోర్‌వెల్ నీరు వెంటనే ఆపి ఎత్తు మళ్ళ పక్కన నీరు బయటకు పోయే కాలువలు తెరవండి.",
+      "వేర్ల వద్ద ట్రైకోడెర్మా విరిడి (10 గ్రా/లీ) + సూడోమోనాస్ (10 గ్రా/లీ) + వేప పిండి కషాయం పోయండి.",
+      "పూర్తిగా వాలిపోయిన మొక్కలను మట్టితో సహా పీకి దూరంగా నాశనం చేయండి."
+    ],
+    "chemical_treatment": [
+      "Drench root zone with Carbendazim 50% WP @ 2.0 g/L OR Copper Oxychloride 50% WP @ 3.0 g/L."
+    ],
+    "chemical_treatment_te": [
+      "వేర్ల వద్ద కార్బెండజిమ్ 50% WP @ 2.0 గ్రా/లీటర్ లేదా కాపర్ ఆక్సీక్లోరైడ్ 50% WP @ 3.0 గ్రా/లీటర్ పోయండి."
+    ]
+  },
+  "Paddy Blast (Magnaporthe)": {
+    "predicted_class": "Paddy Blast (Magnaporthe)",
+    "predicted_class_te": "వరి అగ్గి తెగులు (Paddy Blast — మాగ్నాపోర్తే)",
+    "meaning": "Spindle/diamond-shaped grey lesions with brown borders on paddy leaves or blackening at the panicle neck triggered by >85% humidity.",
+    "meaning_te": "85% కంటే ఎక్కువ తేమ వల్ల వరి ఆకులపై కంటి ఆకారంలో బూడిద-గోధుమ మచ్చలు లేదా వెన్ను మెడ వద్ద నల్లబడటం కనిపిస్తోంది.",
+    "severity": "Critical",
+    "organic_treatment": [
+      "Stop extra Nitrogen top-dressing immediately; maintain shallow AWD watering rather than stagnant deep water.",
+      "Spray Onion/Garlic skin antifungal rinse (1:5) + Pseudomonas fluorescens (10 g/L) OR Chulha Wood Ash silica tea (1:15) AFTER 4 PM during flowering."
+    ],
+    "organic_treatment_te": [
+      "అదనపు యూరియా వేయడం వెంటనే ఆపి పొలంలో AWD పద్ధతిలో తక్కువ నీరు ఉంచండి.",
+      "సాయంత్రం 4 తర్వాత ఉల్లి/వెల్లుల్లి తొక్కల కషాయం (1:5) + సూడోమోనాస్ (10 గ్రా/లీ) లేదా పొయ్యి బూడిద ద్రావణం పిచికారీ చేయండి."
+    ],
+    "chemical_treatment": [
+      "Spray Tricyclazole 75% WP @ 0.6 g/L OR Isoprothiolane 40% EC @ 1.5 ml/L.",
+      "If flowering is active, spray strictly AFTER 4 PM to avoid pollen wash-off."
+    ],
+    "chemical_treatment_te": [
+      "ట్రైసైక్లాజోల్ 75% WP @ 0.6 గ్రా/లీటర్ లేదా ఐసోప్రొథియోలేన్ 40% EC @ 1.5 మి.లీ/లీటర్ పిచికారీ చేయండి.",
+      "పూత దశలో ఉంటే పుప్పొడి పాడవకుండా సాయంత్రం 4 గంటల తర్వాతే పిచికారీ చేయండి."
+    ]
+  },
+  "Paddy Brown Planthopper (BPH) & Stem Borer": {
+    "predicted_class": "Paddy Brown Planthopper (BPH) & Stem Borer",
+    "predicted_class_te": "వరి సుడిదోమ (BPH) & కాండం తొలుచు పురుగు",
+    "meaning": "Circular drying ('hopper burn') at rice tiller bases from sap-sucking BPH OR dead central shoots ('dead heart') / empty white panicles from Stem Borer.",
+    "meaning_te": "మొదళ్ళలో సుడిదోమ రసం పీల్చడం వల్ల గుండ్రంగా ఎండిపోవడం లేదా కాండం పురుగు వల్ల మొవ్వు చనిపోవడం కనిపిస్తోంది.",
+    "severity": "Critical",
+    "organic_treatment": [
+      "Drain standing water for 3–4 days (AWD dry cycle) and part rice rows every 2 m for sunlight to hit stem bases.",
+      "Direct Neem Oil / Nimbecidine 300 PPM @ 5 ml/L straight onto lower tillers; preserve bund Cowpea/Marigold spider predators."
+    ],
+    "organic_treatment_te": [
+      "3–4 రోజులు పొలంలోని నీరంతా తీసివేసి, ప్రతి 2 మీటర్లకు వరి మొక్కలను పక్కకు తీసి ఎండ తగిలేలా చేయండి.",
+      "మొక్కల మొదళ్ళపై నింబిసిడిన్ 300 PPM @ 5 మి.లీ/లీటర్ పిచికారీ చేయండి; గట్లపై మిత్ర పురుగులను రక్షించండి."
+    ],
+    "chemical_treatment": [
+      "For BPH: Buprofezin 25% SC @ 1.5 ml/L OR Pymetrozine 50% WG @ 0.6 g/L directed at stem base.",
+      "For Stem Borer: Chlorantraniliprole 18.5% SC @ 0.3 ml/L OR Cartap Hydrochloride 50% SP @ 2.0 g/L."
+    ],
+    "chemical_treatment_te": [
+      "సుడిదోమకు: బుప్రోఫెజిన్ 25% SC @ 1.5 మి.లీ/లీటర్ లేదా పైమెట్రోజైన్ 50% WG @ 0.6 గ్రా/లీటర్ మొదళ్ళలో పిచికారీ చేయండి.",
+      "కాండం పురుగుకు: క్లోరాంట్రానిలిప్రోల్ 18.5% SC @ 0.3 మి.లీ/లీటర్ పిచికారీ చేయండి."
+    ]
+  },
+  "Maize Fall Armyworm (FAW)": {
+    "predicted_class": "Maize Fall Armyworm (FAW)",
+    "predicted_class_te": "మొక్కజొన్న కత్తెర పురుగు (Fall Armyworm)",
+    "meaning": "Ragged shot-holes, papery window-pane leaf scraping, and moist sawdust-like frass packed inside young maize whorls.",
+    "meaning_te": "మొక్కజొన్న లేత సుడిలో రంధ్రాలు మరియు రంపపు పొట్టు వంటి విసర్జన కనిపిస్తోంది.",
+    "severity": "Critical",
+    "organic_treatment": [
+      "Spray Nimbecidine 300 PPM @ 5 ml/L or NSKE 5% directly inside the central whorl nozzle-down.",
+      "Apply a pinch of dry fine sand + Chulha wood ash (or lime 9:1) inside infested whorls; install 2 FAW pheromone traps/acre equivalent."
+    ],
+    "organic_treatment_te": [
+      "నింబిసిడిన్ 300 PPM @ 5 మి.లీ/లీటర్ లేదా వేప గింజల కషాయం 5% నేరుగా సుడి లోపలికి పిచికారీ చేయండి.",
+      "పురుగు పట్టిన సుడిలో పొడి ఇసుక + పొయ్యి బూడిద మిశ్రమాన్ని కొద్దిగా వేయండి."
+    ],
+    "chemical_treatment": [
+      "Target whorl spray: Emamectin Benzoate 5% SG @ 0.4 g/L OR Spinetoram 11.7% SC @ 0.5 ml/L.",
+      "If older larvae >1 cm: Chlorantraniliprole 18.5% SC @ 0.4 ml/L into central whorl only."
+    ],
+    "chemical_treatment_te": [
+      "సుడిలోకి పిచికారీ: ఎమామెక్టిన్ బెంజోయేట్ 5% SG @ 0.4 గ్రా/లీటర్ లేదా స్పినెటోరామ్ 11.7% SC @ 0.5 మి.లీ/లీటర్.",
+      "పెద్ద పురుగులకు: క్లోరాంట్రానిలిప్రోల్ 18.5% SC @ 0.4 మి.లీ/లీటర్ సుడిలో మాత్రమే పిచికారీ చేయండి."
+    ]
+  },
+  "Maize Turcicum Leaf Blight": {
+    "predicted_class": "Maize Turcicum Leaf Blight",
+    "predicted_class_te": "మొక్కజొన్న టర్సికమ్ ఆకు ఎండు తెగులు",
+    "meaning": "Elongated cigar-shaped grey-green to tan necrotic streaks along maize leaf blades during cool humid weather.",
+    "meaning_te": "చల్లని తేమ వాతావరణంలో మొక్కజొన్న ఆకులపై పొడవైన సిగార్ ఆకారపు బూడిద-గోధుమ మచ్చలు ఏర్పడుతున్నాయి.",
+    "severity": "High",
+    "organic_treatment": [
+      "Remove heavily blighted lower leaves to improve airflow between 60×20 cm ridges.",
+      "Spray fermented Onion/Garlic skin rinse (1:5) + Trichoderma viride @ 5 g/L + Wood ash potassium tea (1:15)."
+    ],
+    "organic_treatment_te": [
+      "కింది వ్యాధి సోకిన ఆకులను తొలగించి గాలి వెలుతురు బాగా తగిలేలా చూడండి.",
+      "ఉల్లి/వెల్లుల్లి తొక్కల కషాయం (1:5) + ట్రైకోడెర్మా విరిడి @ 5 గ్రా/లీటర్ + పొయ్యి బూడిద ద్రావణం పిచికారీ చేయండి."
+    ],
+    "chemical_treatment": [
+      "Spray Mancozeb 75% WP @ 2.5 g/L OR Azoxystrobin 18.2% + Difenoconazole 11.4% SC @ 1.0 ml/L."
+    ],
+    "chemical_treatment_te": [
+      "మాంకోజెబ్ 75% WP @ 2.5 గ్రా/లీటర్ లేదా అజోక్సిస్ట్రోబిన్ 18.2% + డైఫెనోకొనజోల్ 11.4% SC @ 1.0 మి.లీ/లీటర్ పిచికారీ చేయండి."
+    ]
+  },
+  "Maize Charcoal / Stalk Rot & Root Rot": {
+    "predicted_class": "Maize Charcoal / Stalk Rot & Root Rot",
+    "predicted_class_te": "మొక్కజొన్న బొగ్గు / కాండం కుళ్ళు & వేరు కుళ్ళు",
+    "meaning": "Softened hollow lower maize internodes with blackened pith or water-soaked root rot from furrow stagnation or dry heat stress.",
+    "meaning_te": "కాలువల్లో నీరు నిలవడం లేదా అతి ఎండ ఒత్తిడి వల్ల మొక్కజొన్న అడుగు కాండం కుళ్ళి పడిపోతోంది.",
+    "severity": "Critical",
+    "organic_treatment": [
+      "Clear drainage furrows immediately to eliminate any standing water around ridges.",
+      "Drench lower stalk collar with Trichoderma viride (10 g/L) + Neem Cake extract; feed Potassium (Banana Peel 1:10) during grain fill."
+    ],
+    "organic_treatment_te": [
+      "బోదెల కాలువల్లో నీరు నిలవకుండా వెంటనే బయటకు పంపండి.",
+      "మొక్క మొదళ్ళ వద్ద ట్రైకోడెర్మా విరిడి (10 గ్రా/లీ) + వేప పిండి ద్రావణం పోసి, అరటి తొక్కల పొటాషియం ఇవ్వండి."
+    ],
+    "chemical_treatment": [
+      "Drench stalk base & root zone with Carbendazim 50% WP @ 2.0 g/L OR Copper Oxychloride 50% WP @ 2.5 g/L."
+    ],
+    "chemical_treatment_te": [
+      "కాండం మొదలు & వేర్ల వద్ద కార్బెండజిమ్ 50% WP @ 2.0 గ్రా/లీటర్ లేదా కాపర్ ఆక్సీక్లోరైడ్ 50% WP @ 2.5 గ్రా/లీటర్ పోయండి."
+    ]
+  }
+}

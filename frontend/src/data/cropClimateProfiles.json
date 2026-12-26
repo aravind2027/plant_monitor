@@ -1,0 +1,444 @@
+{
+  "green-chilli": {
+    "crop_slug": "green-chilli",
+    "preferredSeason": "Kharif (Jun–Jul) & Rabi (Oct–Nov)",
+    "preferredSeason_te": "ఖరీఫ్ (జూన్–జూలై) & రబీ (అక్టోబర్–నవంబర్)",
+    "weatherType": "Warm",
+    "weatherBadge": "Warm / Hot",
+    "sowingMonthsTelangana": "Jun–Jul (Kharif), Oct–Nov (Rabi), Jan–Feb (Early Summer)",
+    "idealMonths": [6, 7, 10, 11, 1, 2],
+    "floweringTempC": { "min": 22, "max": 32, "label": "22–32°C", "label_te": "22–32°C" },
+    "idealSoil": "Well-drained Red Sandy Loam (Chalka) or light Black Clay Loam",
+    "idealSoil_te": "నీరు నిలవని ఎర్ర చెల్కా నేల లేదా తేలికపాటి నల్ల రేగడి",
+    "soilPH": "6.0 – 6.8",
+    "drainageReq": "High — 18 cm raised beds with clear furrows",
+    "soilConditionTip": "Soil should feel friable, crumbly, and evenly moist like a wrung sponge — never soggy or waterlogged.",
+    "soilConditionTip_te": "మట్టి పొడిపొడిగా, గుల్లగా మరియు తేమగా ఉండాలి — ఎప్పుడూ నీరు నిలవకూడదు.",
+    "wateringNursery": {
+      "summer": "Light morning + 4 PM rose-can mist daily (cut evening mist if humid)",
+      "winter": "Once daily morning light mist only",
+      "summer_te": "వేసవిలో ఉదయం & సాయంత్రం 4గం తేలికపాటి తుంపర",
+      "winter_te": "చలికాలంలో ఉదయాన్నే ఒక్కసారి తేలికపాటి తుంపర"
+    },
+    "wateringVegetative": {
+      "summer": "Borewell drip every 2 days (45 mins, morning)",
+      "winter": "Borewell drip every 4–5 days (40 mins, morning)",
+      "summer_te": "ప్రతి 2 రోజులకు ఉదయం 45 నిమిషాల డ్రిప్",
+      "winter_te": "ప్రతి 4–5 రోజులకు ఉదయం 40 నిమిషాల డ్రిప్"
+    },
+    "wateringFlowering": {
+      "summer": "Every 2 days steady drip (prevents flower drop)",
+      "winter": "Every 3–4 days steady drip in morning",
+      "summer_te": "పూత రాలకుండా ప్రతి 2 రోజులకు స్థిరమైన డ్రిప్",
+      "winter_te": "ప్రతి 3–4 రోజులకు ఉదయం స్థిరమైన డ్రిప్"
+    }
+  },
+  "tomato": {
+    "crop_slug": "tomato",
+    "preferredSeason": "Rabi (Oct–Dec) & Early Kharif (Jun–Jul)",
+    "preferredSeason_te": "రబీ (అక్టోబర్–డిసెంబర్) & ఖరీఫ్ (జూన్–జూలై)",
+    "weatherType": "Warm",
+    "weatherBadge": "Warm / Mild Cool",
+    "sowingMonthsTelangana": "Jun–Jul (Kharif), Sep–Dec (Rabi Peak)",
+    "idealMonths": [6, 7, 9, 10, 11, 12],
+    "floweringTempC": { "min": 18, "max": 28, "label": "18–28°C", "label_te": "18–28°C" },
+    "idealSoil": "Rich Red Sandy Loam to Medium Loam with high organic matter",
+    "idealSoil_te": "సేంద్రియ ఎరువు ఎక్కువగా ఉన్న ఎర్ర గరప నేల",
+    "soilPH": "6.0 – 7.0",
+    "drainageReq": "High — 18–20 cm raised beds",
+    "soilConditionTip": "Soil must be loose, friable, and moist at 15 cm depth before transplanting — never crusted or waterlogged.",
+    "soilConditionTip_te": "మట్టి గుల్లగా, తేమగా ఉండాలి — గట్టిపడినా లేదా నీరు నిలిచినా వేరు కుళ్ళు వస్తుంది.",
+    "wateringNursery": {
+      "summer": "Morning + light afternoon rose-can mist daily",
+      "winter": "Once daily morning misting",
+      "summer_te": "ఉదయం & మధ్యాహ్నం తేలికపాటి నీటి తుంపర",
+      "winter_te": "రోజుకు ఒకసారి ఉదయం తుంపర"
+    },
+    "wateringVegetative": {
+      "summer": "Borewell drip every 2 days (morning)",
+      "winter": "Borewell drip every 4 days (morning)",
+      "summer_te": "ప్రతి 2 రోజులకు ఉదయం డ్రిప్",
+      "winter_te": "ప్రతి 4 రోజులకు ఉదయం డ్రిప్"
+    },
+    "wateringFlowering": {
+      "summer": "Every 2 days steady moisture (prevents blossom-end rot & cracking)",
+      "winter": "Every 3–4 days consistent morning drip",
+      "summer_te": "కాయ పగుళ్ళు రాకుండా ప్రతి 2 రోజులకు స్థిరమైన తేమ",
+      "winter_te": "ప్రతి 3–4 రోజులకు ఉదయం స్థిరమైన డ్రిప్"
+    }
+  },
+  "brinjal": {
+    "crop_slug": "brinjal",
+    "preferredSeason": "All-Season (Best: Kharif Jun–Jul & Rabi Oct–Nov)",
+    "preferredSeason_te": "అన్ని సీజన్లు (ముఖ్యంగా జూన్–జూలై, అక్టోబర్–నవంబర్)",
+    "weatherType": "Warm",
+    "weatherBadge": "Warm / All-Season",
+    "sowingMonthsTelangana": "Jun–Jul (Kharif), Oct–Nov (Rabi), Jan–Feb (Summer)",
+    "idealMonths": [6, 7, 10, 11, 1, 2],
+    "floweringTempC": { "min": 20, "max": 32, "label": "20–32°C", "label_te": "20–32°C" },
+    "idealSoil": "Deep fertile Silt Loam or Clay Loam (tolerates slightly heavier black soil)",
+    "idealSoil_te": "సారవంతమైన లోతైన రేగడి లేదా చెల్కా నేల",
+    "soilPH": "5.8 – 6.8",
+    "drainageReq": "Moderate-High — raised ridges to prevent bacterial wilt",
+    "soilConditionTip": "Deep, crumbly, aerated soil with zero standing water — standing water triggers bacterial wilt rapidly.",
+    "soilConditionTip_te": "మట్టి లోతుగా దున్ని గుల్లగా ఉండాలి — నీరు నిలిస్తే వడలు తెగులు వేగంగా వస్తుంది.",
+    "wateringNursery": {
+      "summer": "Daily morning + light 4 PM mist",
+      "winter": "Once daily morning mist",
+      "summer_te": "ఉదయం & సాయంత్రం 4గం నీటి తుంపర",
+      "winter_te": "ఉదయాన్నే ఒక్కసారి తుంపర"
+    },
+    "wateringVegetative": {
+      "summer": "Borewell drip every 2–3 days (morning)",
+      "winter": "Borewell drip every 5 days (morning)",
+      "summer_te": "ప్రతి 2–3 రోజులకు ఉదయం డ్రిప్",
+      "winter_te": "ప్రతి 5 రోజులకు ఉదయం డ్రిప్"
+    },
+    "wateringFlowering": {
+      "summer": "Every 2 days morning drip for tender glossy fruit fill",
+      "winter": "Every 4 days morning drip",
+      "summer_te": "కాయలు నాణ్యంగా పెరగడానికి ప్రతి 2 రోజులకు డ్రిప్",
+      "winter_te": "ప్రతి 4 రోజులకు ఉదయం డ్రిప్"
+    }
+  },
+  "marigold": {
+    "crop_slug": "marigold",
+    "preferredSeason": "Rabi (Sep–Dec) & Kharif (Jun–Jul)",
+    "preferredSeason_te": "రబీ (సెప్టెంబర్–డిసెంబర్) & ఖరీఫ్ (జూన్–జూలై)",
+    "weatherType": "Warm",
+    "weatherBadge": "Warm / Cool",
+    "sowingMonthsTelangana": "Jun–Jul (Kharif), Sep–Dec (Rabi Peak), Jan–Feb (Summer)",
+    "idealMonths": [6, 7, 9, 10, 11, 12, 1, 2],
+    "floweringTempC": { "min": 18, "max": 29, "label": "18–29°C", "label_te": "18–29°C" },
+    "idealSoil": "Well-drained Sandy Loam or Loamy Soil",
+    "idealSoil_te": "నీరు నిలవని ఎర్ర గరప లేదా ఇసుక నేల",
+    "soilPH": "6.0 – 7.2",
+    "drainageReq": "High — avoid waterlogged bunds",
+    "soilConditionTip": "Light, friable, well-aerated soil; moist at planting without muddiness.",
+    "soilConditionTip_te": "తేలికపాటి గుల్ల మట్టి — బురదగా కాకుండా తేమగా ఉండాలి.",
+    "wateringNursery": {
+      "summer": "Daily morning misting",
+      "winter": "Every 1–2 days light morning mist",
+      "summer_te": "ప్రతిరోజూ ఉదయం నీటి తుంపర",
+      "winter_te": "1–2 రోజులకొకసారి ఉదయం తుంపర"
+    },
+    "wateringVegetative": {
+      "summer": "Every 3 days morning irrigation",
+      "winter": "Every 5–6 days morning irrigation",
+      "summer_te": "ప్రతి 3 రోజులకు ఉదయం నీరు",
+      "winter_te": "ప్రతి 5–6 రోజులకు ఉదయం నీరు"
+    },
+    "wateringFlowering": {
+      "summer": "Every 2–3 days drip (keep water off open blooms)",
+      "winter": "Every 4–5 days morning drip",
+      "summer_te": "పూలపై నీరు పడకుండా ప్రతి 2–3 రోజులకు డ్రిప్",
+      "winter_te": "ప్రతి 4–5 రోజులకు ఉదయం డ్రిప్"
+    }
+  },
+  "cucumber": {
+    "crop_slug": "cucumber",
+    "preferredSeason": "Summer (Jan–Mar) & Kharif (Jun–Jul)",
+    "preferredSeason_te": "వేసవి (జనవరి–మార్చి) & ఖరీఫ్ (జూన్–జూలై)",
+    "weatherType": "Hot",
+    "weatherBadge": "Warm / Hot",
+    "sowingMonthsTelangana": "Jan–Mar (Summer/Zaid), Jun–Jul (Kharif), Oct (Early Rabi)",
+    "idealMonths": [1, 2, 3, 6, 7, 10],
+    "floweringTempC": { "min": 20, "max": 33, "label": "20–33°C", "label_te": "20–33°C" },
+    "idealSoil": "Sandy Loam to Loam rich in organic compost",
+    "idealSoil_te": "సేంద్రియ ఎరువు గల ఇసుకతో కూడిన ఎర్ర గరప నేల",
+    "soilPH": "6.0 – 7.0",
+    "drainageReq": "Very High — 22 cm raised beds prevent Pythium root rot",
+    "soilConditionTip": "Warm, crumbly, well-drained raised bed soil; pre-wet gently 1 day before direct sowing.",
+    "soilConditionTip_te": "వెచ్చగా, గుల్లగా ఉన్న ఎత్తు మళ్ళు — విత్తడానికి 1 రోజు ముందు తేలికగా తడపండి.",
+    "wateringNursery": {
+      "summer": "Light morning watering every 1–2 days until emergence",
+      "winter": "Light morning watering every 2–3 days",
+      "summer_te": "మొలక వచ్చే వరకు 1–2 రోజులకు ఉదయం తేలికపాటి నీరు",
+      "winter_te": "2–3 రోజులకు ఉదయం తేలికపాటి నీరు"
+    },
+    "wateringVegetative": {
+      "summer": "Borewell drip every 2 days (morning)",
+      "winter": "Borewell drip every 4 days (morning)",
+      "summer_te": "ప్రతి 2 రోజులకు ఉదయం డ్రిప్",
+      "winter_te": "ప్రతి 4 రోజులకు ఉదయం డ్రిప్"
+    },
+    "wateringFlowering": {
+      "summer": "Every 1–2 days steady morning drip (prevents bitter cucumbers)",
+      "winter": "Every 3 days morning drip",
+      "summer_te": "కాయ చేదు కాకుండా ప్రతి 1–2 రోజులకు ఉదయం డ్రిప్",
+      "winter_te": "ప్రతి 3 రోజులకు ఉదయం డ్రిప్"
+    }
+  },
+  "bitter-gourd": {
+    "crop_slug": "bitter-gourd",
+    "preferredSeason": "Kharif (Jun–Jul) & Summer (Jan–Mar)",
+    "preferredSeason_te": "ఖరీఫ్ (జూన్–జూలై) & వేసవి (జనవరి–మార్చి)",
+    "weatherType": "Hot",
+    "weatherBadge": "Warm / Hot",
+    "sowingMonthsTelangana": "Jan–Mar (Summer), Jun–Jul (Kharif), Sep–Oct (Early Rabi)",
+    "idealMonths": [1, 2, 3, 6, 7, 9, 10],
+    "floweringTempC": { "min": 24, "max": 35, "label": "24–35°C", "label_te": "24–35°C" },
+    "idealSoil": "Well-drained Sandy Loam to Medium Black Soil",
+    "idealSoil_te": "నీరు నిలవని గరప లేదా మధ్యస్థ నల్ల నేల",
+    "soilPH": "6.0 – 6.8",
+    "drainageReq": "High — 20 cm raised mounds/beds",
+    "soilConditionTip": "Deeply dug pits (30 cm) filled with friable topsoil + decomposed dung; moist, never waterlogged.",
+    "soilConditionTip_te": "30 సెం.మీ లోతు గుంతలలో గుల్ల మట్టి + చివికిన పేడ వేసి తేమగా ఉంచండి.",
+    "wateringNursery": {
+      "summer": "Moisten pits every 2 days in morning for hard seed germination",
+      "winter": "Every 3 days light morning watering",
+      "summer_te": "విత్తనం మొలకెత్తడానికి ప్రతి 2 రోజులకు ఉదయం నీరు",
+      "winter_te": "ప్రతి 3 రోజులకు ఉదయం నీరు"
+    },
+    "wateringVegetative": {
+      "summer": "Borewell drip every 2–3 days (morning)",
+      "winter": "Borewell drip every 4–5 days (morning)",
+      "summer_te": "ప్రతి 2–3 రోజులకు ఉదయం డ్రిప్",
+      "winter_te": "ప్రతి 4–5 రోజులకు ఉదయం డ్రిప్"
+    },
+    "wateringFlowering": {
+      "summer": "Every 2 days morning drip during pod fill",
+      "winter": "Every 3–4 days morning drip",
+      "summer_te": "కాయ పెరుగుదల సమయంలో ప్రతి 2 రోజులకు డ్రిప్",
+      "winter_te": "ప్రతి 3–4 రోజులకు ఉదయం డ్రిప్"
+    }
+  },
+  "bottle-gourd": {
+    "crop_slug": "bottle-gourd",
+    "preferredSeason": "All-Season (Kharif Jun–Jul, Rabi Oct, Summer Jan–Mar)",
+    "preferredSeason_te": "అన్ని సీజన్లు (జూన్–జూలై, అక్టోబర్, జనవరి–మార్చి)",
+    "weatherType": "Hot",
+    "weatherBadge": "Warm / Hot",
+    "sowingMonthsTelangana": "Jan–Mar (Summer), Jun–Jul (Kharif), Oct–Nov (Rabi)",
+    "idealMonths": [1, 2, 3, 6, 7, 10, 11],
+    "floweringTempC": { "min": 22, "max": 35, "label": "22–35°C", "label_te": "22–35°C" },
+    "idealSoil": "Deep fertile Loam or Clay Loam with good drainage",
+    "idealSoil_te": "లోతైన సారవంతమైన గరప లేదా రేగడి నేల",
+    "soilPH": "6.0 – 7.2",
+    "drainageReq": "High — raised beds / basins with drainage slope",
+    "soilConditionTip": "Loose, organic-rich crumbly topsoil; avoid stagnant water around the main vine stem.",
+    "soilConditionTip_te": "కాండం మొదట్లో నీరు నిలవని గుల్ల మట్టి చాలా అవసరం.",
+    "wateringNursery": {
+      "summer": "Every 2 days morning watering",
+      "winter": "Every 3–4 days morning watering",
+      "summer_te": "ప్రతి 2 రోజులకు ఉదయం నీరు",
+      "winter_te": "ప్రతి 3–4 రోజులకు ఉదయం నీరు"
+    },
+    "wateringVegetative": {
+      "summer": "Every 2–3 days morning drip",
+      "winter": "Every 5 days morning drip",
+      "summer_te": "ప్రతి 2–3 రోజులకు ఉదయం డ్రిప్",
+      "winter_te": "ప్రతి 5 రోజులకు ఉదయం డ్రిప్"
+    },
+    "wateringFlowering": {
+      "summer": "Every 2 days steady morning drip (large fruits need steady water)",
+      "winter": "Every 4 days morning drip",
+      "summer_te": "పెద్ద కాయల పెరుగుదలకు ప్రతి 2 రోజులకు ఉదయం డ్రిప్",
+      "winter_te": "ప్రతి 4 రోజులకు ఉదయం డ్రిప్"
+    }
+  },
+  "ridge-gourd": {
+    "crop_slug": "ridge-gourd",
+    "preferredSeason": "Kharif (Jun–Jul) & Summer (Jan–Mar)",
+    "preferredSeason_te": "ఖరీఫ్ (జూన్–జూలై) & వేసవి (జనవరి–మార్చి)",
+    "weatherType": "Hot",
+    "weatherBadge": "Warm / Hot",
+    "sowingMonthsTelangana": "Jan–Mar (Summer), Jun–Jul (Kharif), Sep–Oct (Early Rabi)",
+    "idealMonths": [1, 2, 3, 6, 7, 9, 10],
+    "floweringTempC": { "min": 24, "max": 35, "label": "24–35°C", "label_te": "24–35°C" },
+    "idealSoil": "Loamy to Red Sandy Loam rich in humus",
+    "idealSoil_te": "సేంద్రియ ఎరువు గల ఎర్ర గరప నేల",
+    "soilPH": "6.0 – 6.8",
+    "drainageReq": "High — 20 cm raised beds to prevent downy mildew & root rot",
+    "soilConditionTip": "Friable, airy raised beds with dry mulch surface so trailing roots breathe easily.",
+    "soilConditionTip_te": "గాలి ఆడే గుల్ల ఎత్తు మళ్ళు మరియు మల్చింగ్ ఉంటే వేర్లు బాగా పెరుగుతాయి.",
+    "wateringNursery": {
+      "summer": "Every 2 days light morning watering",
+      "winter": "Every 3 days light morning watering",
+      "summer_te": "ప్రతి 2 రోజులకు ఉదయం తేలికపాటి నీరు",
+      "winter_te": "ప్రతి 3 రోజులకు ఉదయం నీరు"
+    },
+    "wateringVegetative": {
+      "summer": "Every 2–3 days morning drip",
+      "winter": "Every 4–5 days morning drip",
+      "summer_te": "ప్రతి 2–3 రోజులకు ఉదయం డ్రిప్",
+      "winter_te": "ప్రతి 4–5 రోజులకు ఉదయం డ్రిప్"
+    },
+    "wateringFlowering": {
+      "summer": "Every 2 days morning drip (never wet vines at night)",
+      "winter": "Every 3–4 days morning drip",
+      "summer_te": "రాత్రి తడి లేకుండా ప్రతి 2 రోజులకు ఉదయం డ్రిప్",
+      "winter_te": "ప్రతి 3–4 రోజులకు ఉదయం డ్రిప్"
+    }
+  },
+  "chikkudu": {
+    "crop_slug": "chikkudu",
+    "preferredSeason": "Kharif (Jun–Aug) & Early Rabi (Sep–Oct)",
+    "preferredSeason_te": "ఖరీఫ్ (జూన్–ఆగస్టు) & తొలి రబీ (సెప్టెంబర్–అక్టోబర్)",
+    "weatherType": "Warm",
+    "weatherBadge": "Warm / Mild Cool",
+    "sowingMonthsTelangana": "Jun–Aug (Kharif Main), Sep–Oct (Rabi Pole Chikkudu)",
+    "idealMonths": [6, 7, 8, 9, 10],
+    "floweringTempC": { "min": 18, "max": 29, "label": "18–29°C", "label_te": "18–29°C" },
+    "idealSoil": "Well-drained Red Loam or Medium Black Soil",
+    "idealSoil_te": "నీరు నిలవని ఎర్ర లేదా మధ్యస్థ నల్ల నేల",
+    "soilPH": "6.0 – 7.2",
+    "drainageReq": "Moderate-High — avoid water stagnation",
+    "soilConditionTip": "Crumbly, well-aerated soil so nitrogen-fixing Rhizobium root nodules stay active.",
+    "soilConditionTip_te": "వేరు బుడిపెలు బాగా పనిచేయడానికి మట్టి గుల్లగా, గాలి ఆడేలా ఉండాలి.",
+    "wateringNursery": {
+      "summer": "Every 2–3 days light watering until germination",
+      "winter": "Every 3–4 days light morning watering",
+      "summer_te": "మొలక వచ్చే వరకు 2–3 రోజులకు నీరు",
+      "winter_te": "3–4 రోజులకు ఉదయం నీరు"
+    },
+    "wateringVegetative": {
+      "summer": "Every 4 days morning drip (drought-hardy)",
+      "winter": "Every 6–7 days morning drip",
+      "summer_te": "ప్రతి 4 రోజులకు ఉదయం డ్రిప్",
+      "winter_te": "ప్రతి 6–7 రోజులకు ఉదయం డ్రిప్"
+    },
+    "wateringFlowering": {
+      "summer": "Every 3 days morning drip during pod fill",
+      "winter": "Every 5 days morning drip",
+      "summer_te": "కాయల దశలో ప్రతి 3 రోజులకు ఉదయం డ్రిప్",
+      "winter_te": "ప్రతి 5 రోజులకు ఉదయం డ్రిప్"
+    }
+  },
+  "amaranthus": {
+    "crop_slug": "amaranthus",
+    "preferredSeason": "All-Season (Year-Round in Telangana)",
+    "preferredSeason_te": "అన్ని సీజన్లు (సంవత్సరం పొడవునా)",
+    "weatherType": "Warm",
+    "weatherBadge": "All-Season / Warm",
+    "sowingMonthsTelangana": "Jan–Dec (Best growth Feb–Nov; Year-round in Peddapalli)",
+    "idealMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "floweringTempC": { "min": 22, "max": 36, "label": "22–36°C (Harvest before bolting)", "label_te": "22–36°C" },
+    "idealSoil": "Fine-tilth Sandy Loam rich in vermicompost",
+    "idealSoil_te": "వర్మీకంపోస్ట్ గల సన్నని గుల్ల ఎర్ర గరప నేల",
+    "soilPH": "6.0 – 7.0",
+    "drainageReq": "High — flat or 15 cm raised beds with smooth drainage",
+    "soilConditionTip": "Fine, clot-free crumbly surface (no big stones/clods) so tiny seeds germinate uniformly.",
+    "soilConditionTip_te": "చిన్న విత్తనాలు సమానంగా మొలకెత్తడానికి మట్టి గడ్డలు లేకుండా సన్నగా, గుల్లగా ఉండాలి.",
+    "wateringNursery": {
+      "summer": "Daily morning fine rose-can spray until 5 cm tall",
+      "winter": "Every 2 days morning light watering",
+      "summer_te": "మొక్క 5 సెం.మీ ఎదిగే వరకు ప్రతిరోజూ ఉదయం జల్లు",
+      "winter_te": "ప్రతి 2 రోజులకు ఉదయం తేలికపాటి నీరు"
+    },
+    "wateringVegetative": {
+      "summer": "Every 2 days morning irrigation for tender leaves",
+      "winter": "Every 3–4 days morning irrigation",
+      "summer_te": "ఆకులు మృదువుగా ఉండటానికి ప్రతి 2 రోజులకు ఉదయం నీరు",
+      "winter_te": "ప్రతి 3–4 రోజులకు ఉదయం నీరు"
+    },
+    "wateringFlowering": {
+      "summer": "Every 2 days after each leafy cut (morning)",
+      "winter": "Every 3–4 days after each leafy cut",
+      "summer_te": "ప్రతి కోత తర్వాత 2 రోజులకొకసారి నీరు",
+      "winter_te": "ప్రతి కోత తర్వాత 3–4 రోజులకొకసారి నీరు"
+    }
+  },
+  "spinach": {
+    "crop_slug": "spinach",
+    "preferredSeason": "Rabi / Cool Season (Oct–Feb)",
+    "preferredSeason_te": "రబీ / చలికాలం (అక్టోబర్–ఫిబ్రవరి)",
+    "weatherType": "Cool",
+    "weatherBadge": "Cool / Rabi",
+    "sowingMonthsTelangana": "Oct–Feb (Rabi Cool Season; shade net needed Mar–May)",
+    "idealMonths": [10, 11, 12, 1, 2],
+    "floweringTempC": { "min": 14, "max": 25, "label": "14–25°C (Bolts above 32°C)", "label_te": "14–25°C (32°C దాటితే పూతకు వస్తుంది)" },
+    "idealSoil": "Fertile Loam or Clay Loam holding steady cool moisture",
+    "idealSoil_te": "తేమను నిలుపుకునే సారవంతమైన గరప లేదా రేగడి నేల",
+    "soilPH": "6.2 – 7.2",
+    "drainageReq": "Moderate-High — 15 cm raised beds to stop damping-off",
+    "soilConditionTip": "Cool, fine, moist crumbly seedbed — pre-soak seeds 12h and avoid crusting.",
+    "soilConditionTip_te": "చల్లగా, సన్నగా, తేమగా ఉన్న మట్టి — విత్తనాలను 12గం నానబెట్టి విత్తండి.",
+    "wateringNursery": {
+      "summer": "Morning + 4 PM light mist under 50% shade net",
+      "winter": "Every 2 days light morning watering",
+      "summer_te": "50% షేడ్ నెట్ కింద ఉదయం & సాయంత్రం నీటి తుంపర",
+      "winter_te": "ప్రతి 2 రోజులకు ఉదయం తేలికపాటి నీరు"
+    },
+    "wateringVegetative": {
+      "summer": "Every 2 days morning watering (keeps soil cool)",
+      "winter": "Every 3–4 days morning watering",
+      "summer_te": "మట్టి చల్లగా ఉండేందుకు ప్రతి 2 రోజులకు ఉదయం నీరు",
+      "winter_te": "ప్రతి 3–4 రోజులకు ఉదయం నీరు"
+    },
+    "wateringFlowering": {
+      "summer": "Every 2 days post-cut morning watering under shade",
+      "winter": "Every 3–4 days morning watering post-cut",
+      "summer_te": "కోత తర్వాత ప్రతి 2 రోజులకు ఉదయం నీరు",
+      "winter_te": "కోత తర్వాత ప్రతి 3–4 రోజులకు ఉదయం నీరు"
+    }
+  },
+  "paddy": {
+    "crop_slug": "paddy",
+    "preferredSeason": "Kharif (Vanakalam, Jun–Jul) & Rabi (Yasangi, Nov–Dec)",
+    "preferredSeason_te": "ఖరీఫ్ (వానాకాలం, జూన్–జూలై) & రబీ (యాసంగి, నవంబర్–డిసెంబర్)",
+    "weatherType": "WarmHumid",
+    "weatherBadge": "Warm & Humid",
+    "sowingMonthsTelangana": "Jun–Jul (Vanakalam), Nov–Dec (Yasangi)",
+    "idealMonths": [6, 7, 11, 12],
+    "floweringTempC": { "min": 22, "max": 32, "label": "22–32°C (>36°C causes grain sterility/chaff)", "label_te": "22–32°C (36°C దాటితే తాలు గింజలు వస్తాయి)" },
+    "idealSoil": "Heavy Clay Loam to Silty Loam with strong water-holding capacity",
+    "idealSoil_te": "నీటిని నిలుపుకునే బరువైన రేగడి / బంకమన్ను నేల",
+    "soilPH": "5.5 – 6.5",
+    "drainageReq": "Puddled bunded basin with drain outlet (drain 10–15 days pre-harvest)",
+    "soilConditionTip": "Levelled puddled mud before transplanting; use AWD (Alternate Wetting & Drying) cycles and drain 10–15 days prior to harvest.",
+    "soilConditionTip_te": "నాటు వేయడానికి ముందు దమ్ము సమానంగా ఉండాలి; తర్వాత AWD పద్ధతిలో నీరు పెట్టి కోతకు 10–15 రోజుల ముందు ఆరబెట్టండి.",
+    "wateringNursery": {
+      "summer": "Keep wet nursery bed saturated with a thin water film daily",
+      "winter": "Keep nursery bed moist/saturated morning; drain if heavy rain hits",
+      "summer_te": "నారుమడి ఎప్పుడూ తడిగా (సన్నని నీటి పొర) ఉండేలా ఉంచండి",
+      "winter_te": "నారుమడికి ఉదయం తడిగా ఉంచి భారీ వర్షం వస్తే నీరు తీసివేయండి"
+    },
+    "wateringVegetative": {
+      "summer": "AWD cycles: maintain 2–5 cm standing water, re-irrigate when hairline cracks show",
+      "winter": "AWD cycles: 2–3 cm standing water; avoid continuous deep submergence",
+      "summer_te": "AWD పద్ధతిలో 2–5 సెం.మీ నీరు నిల్వ ఉంచి ఆరిన తర్వాత మళ్ళీ పెట్టండి",
+      "winter_te": "2–3 సెం.మీ నీరు నిల్వ ఉంచి లోతుగా మునగకుండా చూడండి"
+    },
+    "wateringFlowering": {
+      "summer": "Keep 3–5 cm standing water through booting/grain filling; drain 10–15d pre-harvest",
+      "winter": "Keep 2–4 cm shallow water through grain fill; drain completely 10–15d before harvest",
+      "summer_te": "పొట్ట & గింజ దశలో 3–5 సెం.మీ నీరు ఉంచి కోతకు 10–15 రోజుల ముందు వడగట్టండి",
+      "winter_te": "గింజ నిండే వరకు 2–4 సెం.మీ నీరు ఉంచి కోతకు 10–15 రోజుల ముందు తీసివేయండి"
+    }
+  },
+  "corn": {
+    "crop_slug": "corn",
+    "preferredSeason": "Kharif (Jun–Jul), Rabi (Oct–Nov) & Spring (Jan–Feb)",
+    "preferredSeason_te": "ఖరీఫ్ (జూన్–జూలై), రబీ (అక్టో–నవ) & వేసవి ఆరంభం (జన–ఫిబ్ర)",
+    "weatherType": "Warm",
+    "weatherBadge": "Warm Sun",
+    "sowingMonthsTelangana": "Jun–Jul (Kharif), Oct–Nov (Rabi), Jan–Feb (Irrigated Spring)",
+    "idealMonths": [6, 7, 10, 11, 1, 2],
+    "floweringTempC": { "min": 20, "max": 30, "label": "20–30°C (>35°C dry wind hurts silking/pollination)", "label_te": "20–30°C (35°C దాటితే పుప్పొడి ఎండి గింజలు తగ్గుతాయి)" },
+    "idealSoil": "Deep, well-drained Red Sandy Loam to Medium Black Loam (never waterlogged)",
+    "idealSoil_te": "నీరు నిలవని లోతైన ఎర్ర గరప నేల లేదా తేలికపాటి నల్ల రేగడి",
+    "soilPH": "6.0 – 7.5",
+    "drainageReq": "Very High — 60×20 cm ridges & furrows; zero stagnant water",
+    "soilConditionTip": "Deep-ploughed, well-aerated friable ridge soil; zero waterlogging to avoid Charcoal / Stalk Rot.",
+    "soilConditionTip_te": "లోతు దుక్కి చేసిన గుల్ల బోదెల మట్టి — నీరు నిలిస్తే కాండం కుళ్ళు వస్తుంది.",
+    "wateringNursery": {
+      "summer": "Light furrow soak immediately at sowing + day 5–7 until uniform emergence",
+      "winter": "Furrow soak at sowing + repeat day 8–10 if topsoil dries",
+      "summer_te": "విత్తిన వెంటనే కాలువలలో తేలికపాటి తడి + 5–7వ రోజు తడి ఇవ్వండి",
+      "winter_te": "విత్తిన వెంటనే తడి + 8–10వ రోజు తేమను బట్టి తడి పెట్టండి"
+    },
+    "wateringVegetative": {
+      "summer": "Every 5–7 days morning irrigation; CRITICAL at Knee-High (Day 25–30)",
+      "winter": "Every 8–10 days morning irrigation; never allow water stagnation in furrows",
+      "summer_te": "వేసవిలో ప్రతి 5–7 రోజులకు ఉదయం తడి (మోకాలి ఎత్తు దశ కీలకం)",
+      "winter_te": "చలికాలంలో ప్రతి 8–10 రోజులకు ఉదయం తడి (నీరు నిలవనీయవద్దు)"
+    },
+    "wateringFlowering": {
+      "summer": "Every 5–6 days CRITICAL at Tasseling, Silking & Grain Filling (avoid stress!)",
+      "winter": "Every 7–9 days steady moisture at Silking & Milk stage for full cob fill",
+      "summer_te": "పూత, పీచు & గింజ నిండే దశల్లో ప్రతి 5–6 రోజులకు తప్పనిసరి తడి ఇవ్వండి",
+      "winter_te": "పీచు & పాల దశల్లో ప్రతి 7–9 రోజులకు క్రమం తప్పకుండా తడి పెట్టండి"
+    }
+  }
+}
